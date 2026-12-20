@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_Name,City,Salesperson,Product,Category,Quantity,Unit_Price,Discount,Sales_Amount,Profit,Payment_Mode,Sales_Channel
+ORD10001,2025-07-12,Pooja Iyer,Kolkata,Sana,Jacket,Clothing,4,3429.5,0.1,12346.2,4389.25,Cash,Offline
+ORD10002,2025-05-16,Arjun Rao,Mumbai,Diya,Office Chair,Furniture,4,7054.79,0.1,25397.24,4218.02,UPI,Offline
+ORD10003,2025-01-25,Pooja Rao,Jaipur,Sana,Monitor,Electronics,6,12315.99,0.15,62811.55,18078.62,Cash,Offline
+ORD10004,2025-01-16,Sana Nair,Mumbai,Ishaan,Office Chair,Furniture,4,6050.58,0.1,21782.09,4059.35,Net Banking,Online
+ORD10005,2025-07-26,Rahul Nair,Mumbai,Diya,Table,Furniture,2,6667.09,0.05,12667.47,4066.3,Net Banking,Offline
+ORD10006,2025-10-31,Meera Das,Pune,Diya,Headphones,Electronics,6,2652.38,0.05,15118.57,4611.69,Net Banking,Online
+ORD10007,2025-07-22,Ananya Singh,Delhi,Aarav,Monitor,Electronics,6,12395.64,0.1,66936.46,11848.45,UPI,Online
+ORD10008,2025-06-21,Priya Singh,Hyderabad,Rohan,T-Shirt,Clothing,5,607.83,0.15,2583.28,555.34,Cash,Online
+ORD10009,2025-01-13,Meera Gupta,Hyderabad,Kabir,Smartphone,Electronics,4,20744.17,0.05,78827.85,12463.88,Credit Card,Offline
+ORD10010,2025-07-23,Kabir Gupta,Bengaluru,Diya,Jeans,Clothing,1,1902.2,0.1,1711.98,469.66,Credit Card,Online
+ORD10011,2025-12-09,Ishaan Rao,Pune,Meera,Monitor,Electronics,6,11908.51,0.0,71451.06,17843.36,Debit Card,Online
+ORD10012,2025-08-19,Sana Nair,Bengaluru,Ananya,Smartphone,Electronics,5,21391.98,0.0,106959.9,37363.07,Debit Card,Offline
+ORD10013,2025-09-26,Rohan Sharma,Hyderabad,Meera,Monitor,Electronics,7,12669.0,0.1,79814.7,21004.52,Net Banking,Online
+ORD10014,2025-04-22,Aarav Iyer,Mumbai,Sana,Smartphone,Electronics,6,22348.57,0.0,134091.42,21089.94,Cash,Online
+ORD10015,2025-10-15,Aarav Reddy,Mumbai,Diya,T-Shirt,Clothing,5,617.98,0.0,3089.9,840.11,Credit Card,Offline
+ORD10016,2025-08-03,Ananya Kumar,Delhi,Rohan,Laptop,Electronics,2,51376.52,0.2,82202.43,18818.12,Credit Card,Online
+ORD10017,2025-09-02,Ananya Rao,Jaipur,Diya,Watch,Accessories,4,3697.91,0.0,14791.64,3749.22,Debit Card,Offline
+ORD10018,2025-05-02,Sana Gupta,Hyderabad,Ananya,Smartphone,Electronics,7,22090.96,0.05,146904.88,54998.38,Debit Card,Online
+ORD10019,2025-09-24,Sneha Nair,Kolkata,Ishaan,Desk,Furniture,1,9310.03,0.05,8844.53,1844.53,UPI,Offline
+ORD10020,2025-01-14,Ananya Gupta,Jaipur,Ishaan,Monitor,Electronics,2,12131.65,0.05,23050.13,3786.09,Credit Card,Offline
+ORD10021,2025-07-14,Aarav Patel,Mumbai,Ananya,Headphones,Electronics,4,2377.98,0.2,7609.54,2565.95,Net Banking,Online
+ORD10022,2025-11-22,Aarav Iyer,Bengaluru,Sana,Shoes,Clothing,6,2804.59,0.1,15144.79,4511.0,Debit Card,Online
+ORD10023,2025-01-12,Diya Sharma,Kolkata,Ananya,Headphones,Electronics,6,2381.23,0.2,11429.9,3627.25,UPI,Offline
+ORD10024,2025-11-16,Sana Nair,Mumbai,Rohan,T-Shirt,Clothing,6,563.57,0.05,3212.35,571.4,Debit Card,Online
+ORD10025,2025-04-19,Arjun Nair,Pune,Kabir,Laptop,Electronics,2,50950.04,0.1,91710.07,31944.78,Debit Card,Online
+ORD10026,2025-09-19,Priya Nair,Hyderabad,Meera,T-Shirt,Clothing,1,628.68,0.0,628.68,218.67,Net Banking,Online
+ORD10027,2025-07-02,Aarav Singh,Delhi,Diya,Bookshelf,Furniture,5,5237.4,0.05,24877.65,3471.67,Cash,Offline
+ORD10028,2025-06-02,Sneha Gupta,Mumbai,Meera,Laptop,Electronics,6,60128.55,0.1,324694.17,44617.51,Cash,Offline
+ORD10029,2025-05-02,Arjun Iyer,Delhi,Ananya,Headphones,Electronics,1,2664.71,0.15,2265.0,723.7,Net Banking,Offline
+ORD10030,2025-05-17,Rohan Rao,Delhi,Diya,Bookshelf,Furniture,1,4728.85,0.1,4255.97,657.34,Credit Card,Online
+ORD10031,2025-05-11,Ishaan Reddy,Kolkata,Ishaan,Shoes,Clothing,6,2394.74,0.0,14368.44,3239.33,Credit Card,Offline
+ORD10032,2025-03-02,Arjun Sharma,Pune,Aarav,Backpack,Accessories,5,1339.72,0.0,6698.6,2344.33,UPI,Online
+ORD10033,2025-12-26,Arjun Iyer,Jaipur,Kabir,Smartphone,Electronics,5,22795.14,0.05,108276.91,32193.14,Net Banking,Offline
+ORD10034,2025-03-28,Rohan Sharma,Hyderabad,Ishaan,Laptop,Electronics,7,52243.26,0.1,329132.54,89448.93,Net Banking,Offline
+ORD10035,2025-11-02,Kavya Gupta,Jaipur,Diya,Laptop,Electronics,6,50071.58,0.2,240343.58,85137.05,Net Banking,Online
+ORD10036,2025-08-23,Sana Singh,Jaipur,Kabir,Shoes,Clothing,5,2745.08,0.0,13725.4,3302.64,Net Banking,Online
+ORD10037,2025-03-02,Kabir Das,Chennai,Ishaan,Bookshelf,Furniture,5,4575.8,0.0,22879.0,5851.35,Credit Card,Offline
+ORD10038,2025-05-19,Rahul Nair,Kolkata,Meera,Desk,Furniture,4,9334.34,0.05,35470.49,4728.11,Cash,Online
+ORD10039,2025-10-07,Rahul Sharma,Bengaluru,Diya,Table,Furniture,6,7419.73,0.15,37840.62,9138.21,Cash,Online
+ORD10040,2025-11-11,Priya Iyer,Delhi,Aarav,T-Shirt,Clothing,4,555.85,0.1,2001.06,710.93,Debit Card,Offline
+ORD10041,2025-12-30,Vikram Nair,Jaipur,Aarav,Monitor,Electronics,7,12722.12,0.1,80149.36,14147.78,Credit Card,Offline
+ORD10042,2025-08-13,Ananya Rao,Pune,Rohan,Headphones,Electronics,4,2335.65,0.1,8408.34,1943.74,Cash,Offline
+ORD10043,2025-10-14,Diya Iyer,Hyderabad,Meera,Jacket,Clothing,4,3263.74,0.2,10443.97,3643.58,Cash,Offline
+ORD10044,2025-09-02,Rahul Patel,Kolkata,Ishaan,Jeans,Clothing,2,1740.11,0.15,2958.19,537.63,Debit Card,Online
+ORD10045,2025-02-16,Sneha Reddy,Delhi,Ananya,Monitor,Electronics,2,13046.71,0.05,24788.75,6949.2,Net Banking,Online
+ORD10046,2025-05-18,Kabir Reddy,Bengaluru,Kabir,Table,Furniture,1,7900.75,0.1,7110.68,943.51,Net Banking,Offline
+ORD10047,2025-09-21,Kavya Rao,Bengaluru,Ananya,Smartphone,Electronics,5,22818.82,0.0,114094.1,29878.66,Debit Card,Online
+ORD10048,2025-12-02,Aarav Gupta,Pune,Ishaan,Smartphone,Electronics,4,23237.69,0.0,92950.76,11225.76,Cash,Offline
+ORD10049,2025-09-06,Nikhil Gupta,Hyderabad,Diya,Headphones,Electronics,7,2582.84,0.1,16271.89,5800.69,Credit Card,Online
+ORD10050,2025-03-14,Aarav Sharma,Chennai,Aarav,T-Shirt,Clothing,6,649.28,0.1,3506.11,1299.36,Net Banking,Offline
+ORD10051,2025-12-20,Nikhil Reddy,Kolkata,Kabir,Shoes,Clothing,2,2781.69,0.0,5563.38,955.51,Cash,Offline
+ORD10052,2025-03-15,Arjun Das,Hyderabad,Kabir,Monitor,Electronics,4,11099.82,0.1,39959.35,7442.47,Debit Card,Online
+ORD10053,2025-10-01,Priya Singh,Hyderabad,Aarav,T-Shirt,Clothing,2,572.49,0.1,1030.48,128.96,Cash,Online
+ORD10054,2025-09-16,Kabir Nair,Delhi,Meera,Backpack,Accessories,4,1308.48,0.0,5233.92,1739.13,Debit Card,Offline
+ORD10055,2025-06-02,Priya Singh,Pune,Ishaan,Shoes,Clothing,5,2415.47,0.2,9661.88,2914.51,Cash,Online
+ORD10056,2025-07-05,Pooja Reddy,Jaipur,Ishaan,Monitor,Electronics,4,11769.68,0.05,44724.78,15609.1,UPI,Online
+ORD10057,2025-11-03,Meera Nair,Delhi,Rohan,Table,Furniture,5,7393.87,0.05,35120.88,9613.16,Credit Card,Offline
+ORD10058,2025-06-23,Priya Iyer,Delhi,Sana,Office Chair,Furniture,4,6143.27,0.1,22115.77,5150.75,Debit Card,Offline
+ORD10059,2025-07-12,Sana Nair,Delhi,Kabir,Laptop,Electronics,6,55540.59,0.05,316581.36,68773.11,Cash,Offline
+ORD10060,2025-07-03,Arjun Gupta,Mumbai,Meera,Sunglasses,Accessories,6,1104.46,0.15,5632.75,1679.93,UPI,Online
+ORD10061,2025-06-27,Ishaan Iyer,Bengaluru,Aarav,Monitor,Electronics,6,10933.36,0.05,62320.15,18267.67,Cash,Offline
+ORD10062,2025-11-09,Rahul Reddy,Delhi,Ishaan,T-Shirt,Clothing,5,584.67,0.0,2923.35,654.19,Debit Card,Offline
+ORD10063,2025-10-02,Kabir Nair,Pune,Ishaan,Watch,Accessories,6,3367.67,0.1,18185.42,3575.15,UPI,Offline
+ORD10064,2025-03-01,Pooja Singh,Chennai,Kabir,Office Chair,Furniture,4,6065.68,0.15,20623.31,2533.07,Net Banking,Offline
+ORD10065,2025-01-16,Kabir Rao,Mumbai,Ananya,Headphones,Electronics,4,2446.29,0.0,9785.16,1796.69,UPI,Online
+ORD10066,2025-01-17,Pooja Singh,Pune,Meera,Backpack,Accessories,7,1325.2,0.05,8812.58,2225.61,UPI,Online
+ORD10067,2025-10-17,Vikram Das,Hyderabad,Sana,Monitor,Electronics,6,12330.21,0.1,66583.13,13699.29,Credit Card,Offline
+ORD10068,2025-11-05,Sana Singh,Mumbai,Ananya,Bookshelf,Furniture,7,4783.27,0.15,28460.46,4510.3,Credit Card,Offline
+ORD10069,2025-01-09,Kabir Nair,Jaipur,Sana,Watch,Accessories,3,3499.17,0.1,9447.76,3332.27,Cash,Online
+ORD10070,2025-03-11,Kabir Kumar,Chennai,Rohan,Office Chair,Furniture,3,5882.27,0.2,14117.45,3719.47,Debit Card,Online
+ORD10071,2025-11-17,Ananya Nair,Kolkata,Sana,Laptop,Electronics,5,56471.47,0.2,225885.88,49402.82,Net Banking,Offline
+ORD10072,2025-10-13,Vikram Rao,Pune,Rohan,Wallet,Accessories,5,966.02,0.0,4830.1,915.65,Net Banking,Offline
+ORD10073,2025-08-21,Sana Sharma,Hyderabad,Ishaan,Backpack,Accessories,7,1340.7,0.1,8446.41,1562.62,UPI,Offline
+ORD10074,2025-12-26,Diya Iyer,Pune,Aarav,Table,Furniture,7,7149.56,0.2,40037.54,10929.86,Credit Card,Offline
+ORD10075,2025-12-14,Aarav Kumar,Hyderabad,Ananya,Jeans,Clothing,7,1916.13,0.0,13412.91,3797.16,Cash,Offline
+ORD10076,2025-11-12,Nikhil Patel,Hyderabad,Rohan,Jacket,Clothing,1,3353.24,0.15,2850.25,1046.81,Credit Card,Offline
+ORD10077,2025-09-13,Nikhil Das,Pune,Ishaan,Monitor,Electronics,4,12425.49,0.0,49701.96,13700.22,Credit Card,Online
+ORD10078,2025-11-08,Diya Patel,Delhi,Ananya,Table,Furniture,6,6910.48,0.1,37316.59,10329.07,Net Banking,Online
+ORD10079,2025-08-21,Rohan Iyer,Mumbai,Rohan,Headphones,Electronics,3,2608.82,0.15,6652.49,800.47,UPI,Online
+ORD10080,2025-09-13,Meera Rao,Bengaluru,Diya,Wallet,Accessories,6,917.14,0.05,5227.7,742.45,UPI,Online
+ORD10081,2025-11-18,Sana Rao,Mumbai,Ananya,Smartphone,Electronics,2,19877.74,0.05,37767.71,8120.8,Net Banking,Offline
+ORD10082,2025-04-14,Nikhil Nair,Bengaluru,Rohan,Table,Furniture,7,7771.68,0.0,54401.76,16070.87,Net Banking,Offline
+ORD10083,2025-03-06,Ishaan Kumar,Kolkata,Aarav,Jacket,Clothing,5,3071.61,0.0,15358.05,4548.32,Credit Card,Online
+ORD10084,2025-10-14,Priya Das,Bengaluru,Kabir,Jacket,Clothing,5,3160.57,0.05,15012.71,1822.21,Cash,Offline
+ORD10085,2025-04-27,Pooja Iyer,Delhi,Ananya,Jeans,Clothing,2,1822.38,0.0,3644.76,766.28,Debit Card,Online
+ORD10086,2025-02-07,Pooja Rao,Bengaluru,Rohan,Backpack,Accessories,6,1271.5,0.0,7629.0,2769.04,Cash,Online
+ORD10087,2025-06-13,Meera Nair,Bengaluru,Meera,Monitor,Electronics,1,11722.81,0.0,11722.81,2326.63,Credit Card,Online
+ORD10088,2025-02-10,Rohan Rao,Hyderabad,Ishaan,Smartphone,Electronics,3,23596.16,0.0,70788.48,17546.8,Debit Card,Online
+ORD10089,2025-11-30,Ananya Gupta,Pune,Ishaan,Jeans,Clothing,6,1713.73,0.05,9768.26,3096.09,Credit Card,Offline
+ORD10090,2025-01-18,Priya Sharma,Bengaluru,Diya,Watch,Accessories,4,3472.54,0.1,12501.14,4261.41,UPI,Offline
+ORD10091,2025-06-23,Meera Sharma,Delhi,Diya,Monitor,Electronics,2,10875.08,0.0,21750.16,4758.09,Debit Card,Offline
+ORD10092,2025-11-08,Pooja Gupta,Bengaluru,Ishaan,Monitor,Electronics,2,12285.89,0.0,24571.78,4399.24,Credit Card,Offline
+ORD10093,2025-02-24,Sana Singh,Kolkata,Aarav,Table,Furniture,5,7897.9,0.05,37515.03,6324.23,Cash,Online
+ORD10094,2025-04-26,Kabir Sharma,Pune,Diya,Office Chair,Furniture,5,5951.54,0.0,29757.7,8627.22,Cash,Offline
+ORD10095,2025-03-28,Ishaan Iyer,Chennai,Sana,Jeans,Clothing,6,1734.18,0.15,8844.32,1995.31,Cash,Online
+ORD10096,2025-12-28,Priya Singh,Mumbai,Diya,Office Chair,Furniture,1,5855.21,0.0,5855.21,713.15,Debit Card,Offline
+ORD10097,2025-06-13,Priya Reddy,Bengaluru,Ishaan,Watch,Accessories,4,3585.25,0.05,13623.95,4998.15,Cash,Offline
+ORD10098,2025-08-06,Priya Das,Chennai,Rohan,Monitor,Electronics,1,11355.07,0.15,9651.81,3031.12,Debit Card,Online
+ORD10099,2025-02-24,Kabir Nair,Delhi,Ananya,Jacket,Clothing,6,3242.84,0.15,16538.48,2055.92,UPI,Online
+ORD10100,2025-05-29,Ishaan Das,Mumbai,Diya,Table,Furniture,3,6615.46,0.15,16869.42,4677.86,Credit Card,Offline
+ORD10101,2025-05-06,Ananya Gupta,Pune,Sana,Headphones,Electronics,2,2679.49,0.2,4287.18,1392.65,Net Banking,Offline
+ORD10102,2025-09-28,Ananya Reddy,Kolkata,Ananya,Desk,Furniture,1,9416.04,0.15,8003.63,1855.38,Cash,Offline
+ORD10103,2025-03-18,Pooja Nair,Mumbai,Kabir,Jacket,Clothing,1,3010.81,0.1,2709.73,1013.39,Cash,Offline
+ORD10104,2025-04-27,Aarav Das,Delhi,Ananya,Table,Furniture,5,7356.59,0.1,33104.65,9058.21,Debit Card,Online
+ORD10105,2025-04-23,Rahul Sharma,Bengaluru,Aarav,Smartphone,Electronics,3,21534.07,0.0,64602.21,21813.16,Net Banking,Offline
+ORD10106,2025-10-03,Pooja Reddy,Mumbai,Rohan,Laptop,Electronics,4,59191.4,0.05,224927.32,73654.05,UPI,Online
+ORD10107,2025-09-03,Ananya Gupta,Hyderabad,Diya,Laptop,Electronics,1,54796.4,0.2,43837.12,9220.92,Credit Card,Online
+ORD10108,2025-11-16,Sana Nair,Delhi,Aarav,Jeans,Clothing,3,1944.59,0.2,4667.02,581.44,Debit Card,Online
+ORD10109,2025-05-27,Arjun Singh,Chennai,Aarav,Laptop,Electronics,4,50566.76,0.15,171926.98,37762.63,Credit Card,Online
+ORD10110,2025-08-02,Kavya Rao,Hyderabad,Kabir,Backpack,Accessories,3,1465.84,0.05,4177.64,1184.25,UPI,Offline
+ORD10111,2025-05-21,Rohan Reddy,Kolkata,Rohan,Headphones,Electronics,7,2310.33,0.15,13746.46,4864.83,UPI,Offline
+ORD10112,2025-03-31,Sneha Kumar,Delhi,Rohan,Desk,Furniture,2,9378.44,0.15,15943.35,2433.12,Cash,Online
+ORD10113,2025-04-30,Arjun Patel,Mumbai,Meera,Smartphone,Electronics,2,23936.08,0.15,40691.34,7238.45,Debit Card,Online
+ORD10114,2025-02-18,Kavya Nair,Chennai,Diya,Bookshelf,Furniture,3,4440.64,0.2,10657.54,2714.18,Credit Card,Offline
+ORD10115,2025-01-01,Sana Nair,Delhi,Aarav,Laptop,Electronics,2,49830.6,0.0,99661.2,14113.96,Debit Card,Offline
+ORD10116,2025-03-10,Sana Rao,Kolkata,Diya,Desk,Furniture,5,9879.49,0.15,41987.83,7859.29,Net Banking,Offline
+ORD10117,2025-01-20,Vikram Das,Kolkata,Kabir,Bookshelf,Furniture,1,4648.71,0.15,3951.4,861.78,Credit Card,Online
+ORD10118,2025-08-22,Nikhil Sharma,Mumbai,Meera,Table,Furniture,3,6483.32,0.2,15559.97,4776.4,Cash,Online
+ORD10119,2025-06-01,Sneha Iyer,Mumbai,Ishaan,Monitor,Electronics,5,11743.03,0.2,46972.12,13951.63,Cash,Offline
+ORD10120,2025-12-13,Pooja Gupta,Delhi,Aarav,Bookshelf,Furniture,5,4649.01,0.0,23245.05,4734.91,Net Banking,Online
+ORD10121,2025-03-04,Rohan Kumar,Jaipur,Sana,Wallet,Accessories,6,988.53,0.1,5338.06,1112.46,Credit Card,Offline
+ORD10122,2025-07-25,Sana Rao,Chennai,Sana,Bookshelf,Furniture,7,5010.99,0.1,31569.24,4550.94,Debit Card,Online
+ORD10123,2025-02-17,Rahul Iyer,Pune,Ishaan,Desk,Furniture,4,8326.45,0.0,33305.8,6876.07,UPI,Offline
+ORD10124,2025-10-12,Ishaan Reddy,Kolkata,Ishaan,Smartphone,Electronics,2,23586.77,0.0,47173.54,9734.69,Cash,Online
+ORD10125,2025-07-19,Sneha Iyer,Jaipur,Rohan,Smartphone,Electronics,5,23805.44,0.0,119027.2,28454.58,Cash,Offline
+ORD10126,2025-04-27,Arjun Sharma,Delhi,Meera,Jeans,Clothing,1,1971.41,0.05,1872.84,377.92,Cash,Offline
+ORD10127,2025-11-09,Arjun Iyer,Mumbai,Meera,Jeans,Clothing,4,1956.94,0.15,6653.6,1970.96,Cash,Offline
+ORD10128,2025-11-30,Aarav Iyer,Jaipur,Kabir,Smartphone,Electronics,3,23865.05,0.15,60855.88,7647.57,Credit Card,Offline
+ORD10129,2025-04-22,Rohan Rao,Delhi,Ishaan,Bookshelf,Furniture,4,4550.62,0.1,16382.23,4992.92,Debit Card,Online
+ORD10130,2025-11-11,Ananya Iyer,Chennai,Kabir,T-Shirt,Clothing,3,560.12,0.0,1680.36,491.68,Credit Card,Online
+ORD10131,2025-12-12,Ishaan Sharma,Mumbai,Meera,Jacket,Clothing,1,3129.64,0.2,2503.71,826.04,Cash,Offline
+ORD10132,2025-01-26,Ananya Gupta,Chennai,Sana,Sunglasses,Accessories,5,1020.36,0.15,4336.53,1342.74,Debit Card,Online
+ORD10133,2025-04-18,Rahul Iyer,Pune,Aarav,Jacket,Clothing,2,3151.04,0.1,5671.87,1416.84,Net Banking,Online
+ORD10134,2025-02-04,Rohan Rao,Chennai,Meera,Table,Furniture,1,7528.09,0.2,6022.47,1790.09,Credit Card,Online
+ORD10135,2025-12-08,Kabir Kumar,Bengaluru,Diya,Shoes,Clothing,3,2749.48,0.15,7011.17,1167.22,Cash,Offline
+ORD10136,2025-11-22,Sana Reddy,Bengaluru,Rohan,Table,Furniture,2,6687.23,0.15,11368.29,4035.92,Credit Card,Online
+ORD10137,2025-05-04,Rahul Iyer,Kolkata,Ishaan,Laptop,Electronics,1,54299.48,0.15,46154.56,17120.67,UPI,Online
+ORD10138,2025-10-28,Kabir Kumar,Delhi,Sana,Backpack,Accessories,2,1410.9,0.15,2398.53,853.6,Debit Card,Online
+ORD10139,2025-05-31,Meera Das,Chennai,Sana,T-Shirt,Clothing,4,630.03,0.05,2394.11,680.75,Cash,Offline
+ORD10140,2025-03-06,Sneha Nair,Kolkata,Diya,Laptop,Electronics,3,51428.81,0.15,131143.47,36246.52,Net Banking,Offline
+ORD10141,2025-06-15,Meera Das,Chennai,Meera,Table,Furniture,3,7740.12,0.2,18576.29,2843.23,Cash,Offline
+ORD10142,2025-07-26,Ananya Sharma,Delhi,Aarav,Jeans,Clothing,1,1818.33,0.15,1545.58,301.79,Net Banking,Offline
+ORD10143,2025-05-08,Arjun Reddy,Mumbai,Kabir,Bookshelf,Furniture,2,4721.91,0.15,8027.25,1325.15,Credit Card,Online
+ORD10144,2025-07-25,Aarav Patel,Delhi,Ananya,Headphones,Electronics,4,2588.33,0.0,10353.32,3931.39,Cash,Offline
+ORD10145,2025-06-23,Aarav Kumar,Chennai,Meera,Monitor,Electronics,7,11927.89,0.05,79320.47,10847.8,Debit Card,Online
+ORD10146,2025-03-20,Arjun Reddy,Hyderabad,Diya,T-Shirt,Clothing,1,551.9,0.0,551.9,149.06,Cash,Offline
+ORD10147,2025-12-06,Priya Rao,Chennai,Kabir,Desk,Furniture,3,8199.49,0.05,23368.55,7271.13,Net Banking,Online
+ORD10148,2025-02-09,Meera Gupta,Jaipur,Kabir,Monitor,Electronics,6,11076.78,0.1,59814.61,20832.72,UPI,Offline
+ORD10149,2025-06-20,Pooja Sharma,Delhi,Ananya,Office Chair,Furniture,7,5907.43,0.05,39284.41,11619.4,Net Banking,Offline
+ORD10150,2025-07-02,Vikram Kumar,Kolkata,Rohan,Backpack,Accessories,3,1398.23,0.2,3355.75,943.0,Debit Card,Online
+ORD10151,2025-07-30,Sana Das,Mumbai,Meera,Office Chair,Furniture,2,5984.27,0.15,10173.26,2307.03,Debit Card,Offline
+ORD10152,2025-12-07,Pooja Singh,Mumbai,Meera,Wallet,Accessories,6,880.47,0.05,5018.68,1318.55,Credit Card,Offline
+ORD10153,2025-04-22,Ishaan Singh,Pune,Ananya,Desk,Furniture,3,8722.32,0.05,24858.61,8834.59,Credit Card,Offline
+ORD10154,2025-10-03,Ishaan Singh,Hyderabad,Sana,T-Shirt,Clothing,6,570.89,0.15,2911.54,404.26,Net Banking,Online
+ORD10155,2025-08-14,Aarav Nair,Pune,Ananya,Sunglasses,Accessories,3,1193.26,0.1,3221.8,1220.41,Debit Card,Online
+ORD10156,2025-11-08,Priya Iyer,Jaipur,Ishaan,T-Shirt,Clothing,2,599.57,0.05,1139.18,431.27,Net Banking,Offline
+ORD10157,2025-02-24,Ananya Patel,Delhi,Diya,Table,Furniture,4,6869.29,0.0,27477.16,4905.33,Net Banking,Online
+ORD10158,2025-03-10,Diya Reddy,Mumbai,Kabir,Sunglasses,Accessories,6,1120.74,0.15,5715.77,1615.5,Debit Card,Online
+ORD10159,2025-02-16,Kabir Reddy,Hyderabad,Ananya,Jacket,Clothing,7,3268.62,0.05,21736.32,6168.86,Cash,Online
+ORD10160,2025-04-21,Arjun Rao,Mumbai,Sana,Monitor,Electronics,5,12898.4,0.0,64492.0,15779.97,Debit Card,Online
+ORD10161,2025-12-17,Arjun Nair,Chennai,Meera,T-Shirt,Clothing,3,614.25,0.0,1842.75,479.02,UPI,Offline
+ORD10162,2025-02-05,Kabir Nair,Chennai,Aarav,Office Chair,Furniture,2,7081.52,0.05,13454.89,2282.86,Debit Card,Offline
+ORD10163,2025-03-16,Arjun Kumar,Jaipur,Meera,Sunglasses,Accessories,5,1084.39,0.05,5150.85,1909.25,Net Banking,Offline
+ORD10164,2025-04-21,Vikram Gupta,Jaipur,Aarav,T-Shirt,Clothing,4,648.36,0.0,2593.44,354.45,Credit Card,Online
+ORD10165,2025-09-16,Kabir Iyer,Mumbai,Ananya,Shoes,Clothing,2,2618.15,0.2,4189.04,973.8,UPI,Online
+ORD10166,2025-03-11,Rahul Gupta,Chennai,Sana,Monitor,Electronics,6,11486.51,0.2,55135.25,19599.79,Debit Card,Offline
+ORD10167,2025-04-20,Arjun Kumar,Delhi,Ananya,Wallet,Accessories,6,979.81,0.0,5878.86,1017.6,Net Banking,Online
+ORD10168,2025-06-26,Meera Kumar,Hyderabad,Aarav,Shoes,Clothing,6,2577.33,0.05,14690.78,4201.33,Cash,Online
+ORD10169,2025-04-26,Ishaan Gupta,Chennai,Ishaan,Jacket,Clothing,4,3475.64,0.1,12512.3,4640.24,Net Banking,Offline
+ORD10170,2025-12-08,Sana Reddy,Jaipur,Aarav,Office Chair,Furniture,5,7120.35,0.0,35601.75,13074.01,UPI,Online
+ORD10171,2025-07-05,Vikram Gupta,Delhi,Sana,Jeans,Clothing,7,1813.4,0.1,11424.42,3741.66,Net Banking,Offline
+ORD10172,2025-02-03,Kavya Kumar,Bengaluru,Kabir,Table,Furniture,1,6805.34,0.05,6465.07,867.09,UPI,Offline
+ORD10173,2025-10-22,Meera Iyer,Pune,Ananya,Headphones,Electronics,3,2576.6,0.1,6956.82,1857.21,UPI,Offline
+ORD10174,2025-02-09,Nikhil Rao,Bengaluru,Ananya,Monitor,Electronics,6,11994.35,0.1,64769.49,16054.4,UPI,Online
+ORD10175,2025-09-20,Rahul Das,Hyderabad,Rohan,Table,Furniture,3,6576.23,0.1,17755.82,5694.8,Net Banking,Online
+ORD10176,2025-06-23,Sneha Iyer,Jaipur,Meera,Watch,Accessories,2,3192.23,0.15,5426.79,1147.62,Debit Card,Offline
+ORD10177,2025-12-06,Pooja Iyer,Bengaluru,Rohan,Sunglasses,Accessories,5,1066.49,0.1,4799.2,985.36,Debit Card,Offline
+ORD10178,2025-09-26,Sana Reddy,Mumbai,Diya,Table,Furniture,1,7141.98,0.0,7141.98,1330.17,Credit Card,Offline
+ORD10179,2025-10-20,Ishaan Patel,Chennai,Meera,T-Shirt,Clothing,7,572.71,0.0,4008.97,526.89,Credit Card,Online
+ORD10180,2025-10-05,Vikram Rao,Kolkata,Diya,Wallet,Accessories,6,937.47,0.0,5624.82,1614.34,Credit Card,Online
+ORD10181,2025-06-04,Ananya Patel,Kolkata,Rohan,Smartphone,Electronics,1,22221.05,0.1,19998.94,7235.97,Cash,Online
+ORD10182,2025-10-27,Meera Rao,Bengaluru,Meera,Table,Furniture,4,6826.68,0.05,25941.38,8668.25,Cash,Online
+ORD10183,2025-09-13,Rohan Gupta,Bengaluru,Ananya,T-Shirt,Clothing,3,572.74,0.0,1718.22,456.89,Credit Card,Offline
+ORD10184,2025-07-01,Ananya Das,Mumbai,Ananya,Sunglasses,Accessories,3,1131.46,0.15,2885.22,347.1,Net Banking,Offline
+ORD10185,2025-06-21,Ananya Rao,Mumbai,Meera,Jeans,Clothing,4,1649.22,0.0,6596.88,1688.33,Debit Card,Offline
+ORD10186,2025-02-09,Vikram Nair,Pune,Kabir,Jacket,Clothing,7,3024.11,0.15,17993.45,2871.08,UPI,Offline
+ORD10187,2025-06-07,Sana Nair,Delhi,Rohan,Laptop,Electronics,3,52448.94,0.1,141612.14,19246.59,Credit Card,Online
+ORD10188,2025-01-22,Aarav Das,Pune,Diya,Laptop,Electronics,6,59942.23,0.05,341670.71,55736.25,Cash,Online
+ORD10189,2025-12-31,Kavya Rao,Chennai,Ananya,Shoes,Clothing,2,2814.91,0.0,5629.82,1147.33,Credit Card,Online
+ORD10190,2025-06-06,Priya Iyer,Delhi,Meera,Monitor,Electronics,1,11838.04,0.05,11246.14,2005.12,Cash,Offline
+ORD10191,2025-03-18,Meera Gupta,Delhi,Sana,Headphones,Electronics,1,2535.58,0.2,2028.46,750.43,Net Banking,Offline
+ORD10192,2025-09-30,Priya Rao,Mumbai,Meera,Office Chair,Furniture,3,6333.01,0.0,18999.03,6253.93,Cash,Offline
+ORD10193,2025-03-30,Nikhil Sharma,Chennai,Ananya,Jacket,Clothing,5,3509.11,0.05,16668.27,4585.91,Cash,Online
+ORD10194,2025-06-20,Meera Patel,Chennai,Kabir,Monitor,Electronics,3,11281.35,0.0,33844.05,8779.31,Credit Card,Offline
+ORD10195,2025-01-09,Pooja Singh,Mumbai,Ananya,Jacket,Clothing,2,3055.45,0.05,5805.35,2002.21,Credit Card,Online
+ORD10196,2025-01-13,Ishaan Patel,Mumbai,Ananya,Table,Furniture,2,6713.2,0.1,12083.76,2132.11,Cash,Offline
+ORD10197,2025-02-06,Priya Singh,Kolkata,Rohan,Backpack,Accessories,2,1274.15,0.15,2166.06,650.88,UPI,Online
+ORD10198,2025-09-23,Pooja Iyer,Hyderabad,Kabir,Sunglasses,Accessories,1,1087.07,0.15,924.01,224.41,UPI,Offline
+ORD10199,2025-07-04,Priya Gupta,Mumbai,Kabir,Smartphone,Electronics,1,20848.69,0.1,18763.82,4665.21,Cash,Offline
+ORD10200,2025-09-26,Sana Iyer,Mumbai,Ananya,Monitor,Electronics,6,12427.13,0.1,67106.5,22211.05,UPI,Offline
+ORD10201,2025-01-26,Pooja Patel,Hyderabad,Rohan,Backpack,Accessories,7,1358.57,0.1,8558.99,2197.76,Debit Card,Offline
+ORD10202,2025-10-15,Vikram Kumar,Chennai,Kabir,Monitor,Electronics,4,11718.68,0.2,37499.78,5635.55,Credit Card,Online
+ORD10203,2025-12-02,Sneha Kumar,Delhi,Rohan,Jeans,Clothing,5,1918.65,0.0,9593.25,3096.31,Debit Card,Online
+ORD10204,2025-11-12,Kavya Sharma,Bengaluru,Sana,Office Chair,Furniture,6,5890.16,0.05,33573.91,4507.68,Debit Card,Online
+ORD10205,2025-05-30,Vikram Iyer,Chennai,Kabir,Backpack,Accessories,6,1508.0,0.0,9048.0,2188.38,Credit Card,Online
+ORD10206,2025-09-17,Diya Rao,Hyderabad,Meera,Backpack,Accessories,4,1437.96,0.1,5176.66,1251.62,UPI,Offline
+ORD10207,2025-02-16,Ishaan Patel,Jaipur,Diya,Laptop,Electronics,7,58429.28,0.05,388554.71,89197.23,Net Banking,Offline
+ORD10208,2025-03-03,Kabir Sharma,Hyderabad,Ananya,Table,Furniture,6,6784.95,0.0,40709.7,14198.37,UPI,Online
+ORD10209,2025-05-30,Nikhil Kumar,Pune,Meera,Headphones,Electronics,6,2540.12,0.15,12954.61,2797.71,Debit Card,Offline
+ORD10210,2025-05-07,Vikram Patel,Mumbai,Diya,Bookshelf,Furniture,5,4768.95,0.0,23844.75,4122.55,Cash,Online
+ORD10211,2025-11-18,Vikram Patel,Bengaluru,Kabir,Wallet,Accessories,3,933.49,0.15,2380.4,856.44,Credit Card,Online
+ORD10212,2025-04-18,Rohan Das,Mumbai,Rohan,Wallet,Accessories,1,912.39,0.05,866.77,204.46,UPI,Offline
+ORD10213,2025-10-02,Ananya Sharma,Mumbai,Meera,Smartphone,Electronics,5,22768.9,0.1,102460.05,36961.61,UPI,Offline
+ORD10214,2025-09-29,Aarav Iyer,Jaipur,Meera,Office Chair,Furniture,6,6158.18,0.15,31406.72,7477.7,Debit Card,Online
+ORD10215,2025-12-31,Sneha Reddy,Hyderabad,Meera,Jacket,Clothing,7,3194.76,0.1,20126.99,4498.0,Debit Card,Offline
+ORD10216,2025-06-30,Priya Reddy,Mumbai,Diya,Watch,Accessories,3,3477.82,0.2,8346.77,2193.95,UPI,Online
+ORD10217,2025-03-20,Priya Nair,Chennai,Aarav,Headphones,Electronics,4,2634.62,0.1,9484.63,3524.88,Net Banking,Offline
+ORD10218,2025-04-30,Ishaan Patel,Chennai,Ananya,T-Shirt,Clothing,2,616.99,0.05,1172.28,213.93,Net Banking,Offline
+ORD10219,2025-05-08,Rohan Das,Bengaluru,Sana,Jeans,Clothing,6,1979.58,0.0,11877.48,3627.48,Debit Card,Offline
+ORD10220,2025-07-12,Sana Patel,Mumbai,Rohan,Sunglasses,Accessories,1,1130.59,0.15,961.0,132.08,Cash,Offline
+ORD10221,2025-08-01,Vikram Nair,Bengaluru,Aarav,Monitor,Electronics,4,13165.49,0.2,42129.57,6084.03,Credit Card,Offline
+ORD10222,2025-07-04,Vikram Kumar,Mumbai,Ishaan,Jacket,Clothing,2,3287.47,0.05,6246.19,1156.89,Debit Card,Online
+ORD10223,2025-12-26,Arjun Reddy,Hyderabad,Ananya,Headphones,Electronics,6,2473.14,0.0,14838.84,2709.15,Credit Card,Online
+ORD10224,2025-04-11,Vikram Sharma,Hyderabad,Kabir,T-Shirt,Clothing,7,547.79,0.0,3834.53,877.15,UPI,Online
+ORD10225,2025-08-17,Nikhil Reddy,Hyderabad,Rohan,T-Shirt,Clothing,4,593.14,0.0,2372.56,406.38,UPI,Offline
+ORD10226,2025-02-24,Meera Singh,Jaipur,Ananya,Table,Furniture,5,6772.02,0.1,30474.09,5837.24,Net Banking,Online
+ORD10227,2025-02-08,Sana Rao,Pune,Ishaan,Monitor,Electronics,4,11663.2,0.0,46652.8,17170.54,UPI,Online
+ORD10228,2025-08-11,Aarav Reddy,Kolkata,Meera,Jeans,Clothing,2,1899.59,0.15,3229.3,629.57,Cash,Offline
+ORD10229,2025-01-31,Ishaan Reddy,Kolkata,Rohan,Laptop,Electronics,1,51959.49,0.05,49361.52,13445.0,Net Banking,Online
+ORD10230,2025-01-07,Kavya Iyer,Pune,Ananya,Backpack,Accessories,4,1518.99,0.2,4860.77,1831.86,UPI,Offline
+ORD10231,2025-12-09,Priya Rao,Mumbai,Sana,Backpack,Accessories,4,1281.88,0.15,4358.39,960.61,Debit Card,Offline
+ORD10232,2025-01-28,Sneha Singh,Delhi,Ishaan,T-Shirt,Clothing,5,627.57,0.15,2667.17,685.88,Net Banking,Offline
+ORD10233,2025-08-05,Pooja Singh,Pune,Aarav,T-Shirt,Clothing,3,560.98,0.0,1682.94,436.52,Credit Card,Offline
+ORD10234,2025-11-07,Diya Patel,Hyderabad,Sana,Table,Furniture,2,6828.05,0.1,12290.49,1709.19,Cash,Offline
+ORD10235,2025-06-01,Ananya Iyer,Kolkata,Diya,Smartphone,Electronics,1,22766.46,0.05,21628.14,7818.06,Credit Card,Offline
+ORD10236,2025-07-09,Rohan Das,Chennai,Aarav,Watch,Accessories,6,3739.91,0.05,21317.49,2818.74,Credit Card,Offline
+ORD10237,2025-07-17,Rohan Rao,Chennai,Diya,Desk,Furniture,1,8374.84,0.1,7537.36,2771.36,Debit Card,Offline
+ORD10238,2025-04-13,Sana Das,Kolkata,Aarav,Desk,Furniture,2,8157.68,0.1,14683.82,4153.07,Debit Card,Online
+ORD10239,2025-11-06,Arjun Patel,Delhi,Diya,Smartphone,Electronics,4,21533.92,0.15,73215.33,20629.31,UPI,Offline
+ORD10240,2025-06-03,Sana Sharma,Jaipur,Rohan,Bookshelf,Furniture,6,4416.28,0.15,22523.03,3040.04,Credit Card,Offline
+ORD10241,2025-09-27,Aarav Kumar,Mumbai,Ananya,Monitor,Electronics,6,12317.65,0.2,59124.72,7386.97,Debit Card,Offline
+ORD10242,2025-12-27,Arjun Kumar,Hyderabad,Meera,Office Chair,Furniture,1,5871.1,0.05,5577.55,897.48,UPI,Offline
+ORD10243,2025-10-15,Arjun Sharma,Hyderabad,Rohan,Office Chair,Furniture,1,5917.24,0.2,4733.79,1471.69,Debit Card,Online
+ORD10244,2025-12-21,Ishaan Rao,Chennai,Ishaan,Table,Furniture,7,6852.72,0.1,43172.14,6757.39,Debit Card,Offline
+ORD10245,2025-03-14,Aarav Rao,Mumbai,Rohan,Desk,Furniture,4,9857.75,0.0,39431.0,11893.8,Credit Card,Offline
+ORD10246,2025-09-04,Rohan Iyer,Mumbai,Meera,Headphones,Electronics,4,2381.74,0.05,9050.61,2618.31,Cash,Online
+ORD10247,2025-09-28,Aarav Singh,Mumbai,Rohan,Backpack,Accessories,5,1319.87,0.2,5279.48,1535.86,UPI,Offline
+ORD10248,2025-02-17,Ishaan Iyer,Mumbai,Sana,T-Shirt,Clothing,3,636.83,0.2,1528.39,339.76,Cash,Offline
+ORD10249,2025-06-14,Priya Kumar,Hyderabad,Aarav,Bookshelf,Furniture,2,4818.4,0.1,8673.12,2894.59,Net Banking,Offline
+ORD10250,2025-02-09,Sana Patel,Bengaluru,Diya,Smartphone,Electronics,7,20857.1,0.05,138699.71,51522.7,Net Banking,Online
+ORD10251,2025-03-24,Meera Patel,Kolkata,Rohan,Table,Furniture,3,6952.21,0.0,20856.63,7788.84,Net Banking,Online
+ORD10252,2025-07-14,Sneha Gupta,Mumbai,Ananya,Table,Furniture,6,6933.0,0.15,35358.3,6405.62,UPI,Online
+ORD10253,2025-12-05,Pooja Rao,Kolkata,Aarav,Jacket,Clothing,6,3077.41,0.2,14771.57,5250.87,UPI,Online
+ORD10254,2025-10-09,Sana Sharma,Kolkata,Ishaan,Headphones,Electronics,5,2649.61,0.1,11923.25,1874.53,Net Banking,Online
+ORD10255,2025-01-18,Nikhil Reddy,Bengaluru,Kabir,Headphones,Electronics,4,2382.61,0.05,9053.92,2439.79,Net Banking,Offline
+ORD10256,2025-07-03,Aarav Reddy,Kolkata,Ishaan,Desk,Furniture,6,8851.94,0.05,50456.06,12578.87,Cash,Offline
+ORD10257,2025-07-01,Pooja Singh,Kolkata,Diya,Desk,Furniture,6,8562.1,0.2,41098.08,7232.12,UPI,Offline
+ORD10258,2025-10-26,Pooja Reddy,Bengaluru,Rohan,Headphones,Electronics,2,2542.08,0.05,4829.95,668.0,Credit Card,Offline
+ORD10259,2025-04-18,Rohan Sharma,Pune,Meera,Smartphone,Electronics,5,23389.97,0.0,116949.85,28865.19,UPI,Online
+ORD10260,2025-03-09,Ananya Rao,Mumbai,Diya,Sunglasses,Accessories,2,1061.12,0.1,1910.02,369.21,Cash,Online
+ORD10261,2025-12-03,Diya Gupta,Hyderabad,Rohan,Sunglasses,Accessories,4,1181.96,0.05,4491.45,629.64,Net Banking,Offline
+ORD10262,2025-05-10,Arjun Gupta,Kolkata,Ishaan,Monitor,Electronics,3,11885.88,0.05,33874.76,11198.6,Debit Card,Offline
+ORD10263,2025-06-12,Diya Iyer,Jaipur,Ananya,Headphones,Electronics,1,2576.87,0.05,2448.03,513.06,Cash,Online
+ORD10264,2025-04-27,Kavya Sharma,Mumbai,Ishaan,Monitor,Electronics,6,11684.03,0.1,63093.76,19105.69,Debit Card,Online
+ORD10265,2025-03-31,Sana Das,Delhi,Ananya,Office Chair,Furniture,2,6190.47,0.1,11142.85,3109.75,Cash,Online
+ORD10266,2025-12-19,Sana Sharma,Pune,Meera,Jeans,Clothing,2,1807.91,0.2,2892.66,502.3,Net Banking,Offline
+ORD10267,2025-09-15,Vikram Sharma,Delhi,Aarav,Sunglasses,Accessories,4,1010.41,0.1,3637.48,1262.55,Cash,Offline
+ORD10268,2025-08-12,Aarav Sharma,Hyderabad,Rohan,Shoes,Clothing,7,2732.38,0.15,16257.66,2504.43,Cash,Online
+ORD10269,2025-09-15,Sneha Kumar,Chennai,Sana,Sunglasses,Accessories,5,1082.45,0.0,5412.25,1579.59,UPI,Online
+ORD10270,2025-03-14,Priya Das,Chennai,Ishaan,Shoes,Clothing,1,2492.0,0.2,1993.6,390.49,Cash,Online
+ORD10271,2025-12-27,Pooja Kumar,Kolkata,Diya,Laptop,Electronics,6,49974.93,0.0,299849.58,57070.75,Debit Card,Online
+ORD10272,2025-04-29,Rahul Gupta,Delhi,Ananya,Desk,Furniture,1,9039.09,0.05,8587.14,1927.61,Net Banking,Online
+ORD10273,2025-02-06,Vikram Gupta,Mumbai,Rohan,Office Chair,Furniture,2,6307.76,0.05,11984.74,4010.34,Net Banking,Offline
+ORD10274,2025-05-28,Sana Patel,Hyderabad,Diya,Laptop,Electronics,1,50383.05,0.05,47863.9,5917.52,UPI,Offline
+ORD10275,2025-09-26,Kabir Sharma,Pune,Diya,Table,Furniture,5,7022.5,0.15,29845.62,10265.97,Net Banking,Offline
+ORD10276,2025-01-26,Pooja Patel,Hyderabad,Sana,Jeans,Clothing,5,1681.31,0.0,8406.55,1603.56,UPI,Online
+ORD10277,2025-07-18,Kavya Iyer,Chennai,Meera,Wallet,Accessories,6,826.01,0.0,4956.06,1810.77,Debit Card,Offline
+ORD10278,2025-06-28,Priya Gupta,Jaipur,Aarav,Jeans,Clothing,7,1800.24,0.2,10081.34,3437.4,Credit Card,Online
+ORD10279,2025-01-23,Sana Kumar,Delhi,Ishaan,Backpack,Accessories,5,1451.86,0.05,6896.33,1870.08,Debit Card,Online
+ORD10280,2025-04-02,Meera Das,Delhi,Diya,Smartphone,Electronics,6,21406.21,0.0,128437.26,19683.38,Debit Card,Offline
+ORD10281,2025-04-18,Vikram Reddy,Jaipur,Ishaan,Backpack,Accessories,2,1302.17,0.0,2604.34,957.65,UPI,Online
+ORD10282,2025-08-05,Rohan Singh,Chennai,Ananya,Headphones,Electronics,6,2628.04,0.05,14979.83,5649.75,Net Banking,Online
+ORD10283,2025-09-10,Vikram Rao,Jaipur,Meera,Headphones,Electronics,1,2527.63,0.1,2274.87,395.85,Net Banking,Online
+ORD10284,2025-04-19,Nikhil Nair,Mumbai,Meera,Office Chair,Furniture,6,6278.72,0.2,30137.86,6109.16,UPI,Offline
+ORD10285,2025-11-07,Nikhil Iyer,Hyderabad,Aarav,Desk,Furniture,1,8526.06,0.1,7673.45,2781.49,UPI,Offline
+ORD10286,2025-11-25,Kavya Das,Bengaluru,Kabir,Monitor,Electronics,2,12541.68,0.0,25083.36,5019.68,UPI,Offline
+ORD10287,2025-01-22,Priya Reddy,Pune,Meera,Shoes,Clothing,5,2507.68,0.1,11284.56,1480.39,Debit Card,Offline
+ORD10288,2025-02-28,Kavya Singh,Hyderabad,Aarav,Sunglasses,Accessories,4,1034.53,0.1,3724.31,949.11,Debit Card,Online
+ORD10289,2025-04-15,Vikram Iyer,Delhi,Ananya,Shoes,Clothing,5,2681.81,0.1,12068.15,2572.9,Debit Card,Online
+ORD10290,2025-04-10,Sana Sharma,Mumbai,Rohan,Headphones,Electronics,1,2513.7,0.15,2136.64,434.69,UPI,Online
+ORD10291,2025-09-23,Ananya Gupta,Kolkata,Aarav,Shoes,Clothing,6,2648.6,0.1,14302.44,4175.83,Cash,Online
+ORD10292,2025-01-19,Nikhil Nair,Mumbai,Rohan,Bookshelf,Furniture,3,4457.29,0.0,13371.87,3783.17,Net Banking,Online
+ORD10293,2025-10-20,Vikram Singh,Hyderabad,Ananya,Laptop,Electronics,3,58473.04,0.05,166648.16,29854.77,Cash,Offline
+ORD10294,2025-01-19,Pooja Singh,Pune,Diya,Table,Furniture,2,7809.56,0.15,13276.25,3242.63,Cash,Offline
+ORD10295,2025-09-19,Rohan Gupta,Hyderabad,Rohan,Office Chair,Furniture,1,6737.92,0.2,5390.34,886.28,Net Banking,Offline
+ORD10296,2025-08-23,Rohan Sharma,Pune,Diya,Table,Furniture,6,7146.14,0.05,40733.0,14213.51,Credit Card,Offline
+ORD10297,2025-05-26,Priya Gupta,Bengaluru,Kabir,Laptop,Electronics,2,55534.75,0.0,111069.5,37493.32,Cash,Online
+ORD10298,2025-11-30,Arjun Das,Delhi,Sana,Monitor,Electronics,7,12965.98,0.15,77147.58,16653.51,Debit Card,Offline
+ORD10299,2025-05-01,Aarav Gupta,Delhi,Ishaan,Laptop,Electronics,7,55941.64,0.15,332852.76,93833.43,Debit Card,Online
+ORD10300,2025-04-02,Ananya Reddy,Delhi,Ishaan,Desk,Furniture,6,9049.58,0.05,51582.61,6593.17,Net Banking,Online
+ORD10301,2025-07-20,Sneha Nair,Hyderabad,Diya,Office Chair,Furniture,4,6686.86,0.2,21397.95,6544.4,Credit Card,Online
+ORD10302,2025-08-14,Rahul Das,Bengaluru,Meera,Smartphone,Electronics,6,22784.57,0.1,123036.68,30228.96,Debit Card,Online
+ORD10303,2025-08-22,Vikram Rao,Kolkata,Ishaan,Smartphone,Electronics,5,24180.44,0.0,120902.2,28415.44,Debit Card,Online
+ORD10304,2025-11-10,Rohan Gupta,Bengaluru,Aarav,Jacket,Clothing,6,2958.27,0.2,14199.7,5299.83,Cash,Online
+ORD10305,2025-02-01,Kabir Gupta,Kolkata,Sana,Headphones,Electronics,4,2417.18,0.0,9668.72,2540.13,Net Banking,Offline
+ORD10306,2025-04-18,Nikhil Nair,Delhi,Ananya,Headphones,Electronics,6,2706.66,0.0,16239.96,4453.28,Debit Card,Online
+ORD10307,2025-06-18,Priya Gupta,Chennai,Kabir,Jacket,Clothing,4,3362.21,0.0,13448.84,4606.49,Cash,Online
+ORD10308,2025-10-27,Ishaan Rao,Bengaluru,Diya,Watch,Accessories,7,3494.99,0.15,20795.19,6436.2,Credit Card,Offline
+ORD10309,2025-08-02,Nikhil Nair,Delhi,Diya,Shoes,Clothing,7,2796.29,0.2,15659.22,5020.86,Debit Card,Offline
+ORD10310,2025-04-16,Kavya Gupta,Delhi,Sana,Bookshelf,Furniture,1,4551.66,0.0,4551.66,1141.98,Cash,Offline
+ORD10311,2025-09-18,Sneha Gupta,Kolkata,Ananya,Office Chair,Furniture,4,6122.06,0.15,20815.0,6836.07,Debit Card,Online
+ORD10312,2025-11-18,Ishaan Gupta,Hyderabad,Ananya,Monitor,Electronics,6,12550.59,0.15,64008.01,13263.05,UPI,Online
+ORD10313,2025-05-30,Priya Singh,Hyderabad,Kabir,Jeans,Clothing,6,1783.03,0.2,8558.54,2374.56,Credit Card,Online
+ORD10314,2025-05-24,Kabir Gupta,Delhi,Aarav,Table,Furniture,7,6834.21,0.05,45447.5,7748.23,Cash,Offline
+ORD10315,2025-04-23,Priya Patel,Delhi,Aarav,Desk,Furniture,5,8905.1,0.05,42299.22,10884.06,Debit Card,Offline
+ORD10316,2025-05-05,Diya Singh,Pune,Ishaan,Shoes,Clothing,1,2756.3,0.15,2342.86,796.79,Cash,Offline
+ORD10317,2025-05-22,Kabir Sharma,Jaipur,Diya,Headphones,Electronics,5,2377.56,0.1,10699.02,1426.73,Net Banking,Online
+ORD10318,2025-10-27,Kavya Das,Pune,Rohan,Monitor,Electronics,6,10877.16,0.05,61999.81,9523.75,UPI,Online
+ORD10319,2025-05-09,Ishaan Singh,Pune,Kabir,Jacket,Clothing,5,3179.78,0.15,13514.07,4327.39,Net Banking,Online
+ORD10320,2025-02-20,Arjun Nair,Mumbai,Aarav,Laptop,Electronics,6,58966.2,0.0,353797.2,88156.92,Debit Card,Offline
+ORD10321,2025-04-03,Sneha Gupta,Kolkata,Ishaan,Table,Furniture,6,6991.61,0.05,39852.18,13403.73,UPI,Online
+ORD10322,2025-01-01,Arjun Patel,Delhi,Meera,Watch,Accessories,7,3359.13,0.1,21162.52,6203.49,Cash,Online
+ORD10323,2025-07-14,Ishaan Patel,Kolkata,Kabir,Desk,Furniture,5,9135.53,0.0,45677.65,7329.15,Credit Card,Online
+ORD10324,2025-03-10,Aarav Iyer,Delhi,Kabir,Monitor,Electronics,6,11992.86,0.0,71957.16,23128.66,UPI,Online
+ORD10325,2025-07-26,Arjun Rao,Pune,Kabir,Watch,Accessories,6,3758.78,0.1,20297.41,4155.29,Net Banking,Offline
+ORD10326,2025-01-27,Aarav Gupta,Kolkata,Ananya,Laptop,Electronics,1,59892.86,0.05,56898.22,11630.59,Credit Card,Online
+ORD10327,2025-08-28,Rahul Singh,Delhi,Aarav,T-Shirt,Clothing,7,545.87,0.15,3247.93,934.66,Credit Card,Offline
+ORD10328,2025-02-07,Vikram Das,Chennai,Sana,Laptop,Electronics,6,56515.69,0.05,322139.43,104268.58,Cash,Offline
+ORD10329,2025-03-23,Pooja Gupta,Kolkata,Aarav,Watch,Accessories,3,3735.1,0.0,11205.3,2102.61,Debit Card,Offline
+ORD10330,2025-09-06,Priya Sharma,Mumbai,Rohan,Bookshelf,Furniture,4,5059.58,0.2,16190.66,4079.39,Cash,Online
+ORD10331,2025-01-08,Aarav Patel,Kolkata,Diya,Headphones,Electronics,3,2615.51,0.0,7846.53,2643.53,Cash,Online
+ORD10332,2025-07-23,Diya Nair,Kolkata,Ishaan,Laptop,Electronics,4,52607.88,0.1,189388.37,50567.25,Cash,Offline
+ORD10333,2025-03-31,Meera Gupta,Kolkata,Rohan,Monitor,Electronics,7,13153.82,0.1,82869.07,21466.8,Cash,Online
+ORD10334,2025-06-18,Pooja Das,Mumbai,Ishaan,Office Chair,Furniture,4,6924.33,0.1,24927.59,5304.0,Debit Card,Online
+ORD10335,2025-10-04,Meera Kumar,Delhi,Ananya,Laptop,Electronics,6,54262.98,0.05,309298.99,97802.62,Credit Card,Offline
+ORD10336,2025-05-18,Kabir Kumar,Delhi,Kabir,T-Shirt,Clothing,6,585.63,0.05,3338.09,561.09,Credit Card,Offline
+ORD10337,2025-09-07,Arjun Patel,Bengaluru,Rohan,Shoes,Clothing,4,2728.85,0.05,10369.63,2823.12,UPI,Online
+ORD10338,2025-05-30,Vikram Das,Jaipur,Meera,Smartphone,Electronics,6,22250.51,0.2,106802.45,39579.09,UPI,Online
+ORD10339,2025-05-01,Arjun Singh,Hyderabad,Aarav,Monitor,Electronics,1,11320.31,0.05,10754.29,2964.53,UPI,Online
+ORD10340,2025-05-01,Ananya Nair,Mumbai,Aarav,Office Chair,Furniture,3,6562.92,0.0,19688.76,7357.7,Cash,Online
+ORD10341,2025-09-25,Diya Kumar,Jaipur,Meera,Monitor,Electronics,7,12282.38,0.1,77378.99,9553.09,Credit Card,Offline
+ORD10342,2025-05-21,Ananya Kumar,Pune,Sana,Bookshelf,Furniture,1,5213.99,0.0,5213.99,629.65,Credit Card,Offline
+ORD10343,2025-07-08,Arjun Reddy,Pune,Aarav,Smartphone,Electronics,7,22298.37,0.1,140479.73,47933.39,Debit Card,Online
+ORD10344,2025-11-08,Arjun Sharma,Kolkata,Diya,Laptop,Electronics,2,49879.18,0.1,89782.52,10788.14,UPI,Offline
+ORD10345,2025-05-05,Sneha Singh,Delhi,Rohan,Laptop,Electronics,5,57024.0,0.1,256608.0,73146.62,Credit Card,Offline
+ORD10346,2025-09-01,Nikhil Patel,Pune,Aarav,Wallet,Accessories,7,894.92,0.05,5951.22,2128.57,UPI,Offline
+ORD10347,2025-02-15,Sana Singh,Kolkata,Aarav,Laptop,Electronics,6,51355.09,0.05,292724.01,79400.77,Net Banking,Offline
+ORD10348,2025-10-11,Meera Kumar,Pune,Diya,Monitor,Electronics,1,11155.07,0.2,8924.06,2189.53,Debit Card,Online
+ORD10349,2025-09-29,Priya Reddy,Bengaluru,Ananya,Headphones,Electronics,7,2648.63,0.2,14832.33,5247.71,Debit Card,Online
+ORD10350,2025-07-29,Rohan Reddy,Bengaluru,Ananya,Smartphone,Electronics,2,20606.6,0.05,39152.54,8252.92,Net Banking,Offline
+ORD10351,2025-03-05,Priya Gupta,Bengaluru,Sana,T-Shirt,Clothing,5,625.2,0.1,2813.4,428.97,UPI,Offline
+ORD10352,2025-03-30,Meera Das,Delhi,Kabir,Headphones,Electronics,6,2280.35,0.1,12313.89,4165.94,Net Banking,Offline
+ORD10353,2025-02-18,Meera Gupta,Jaipur,Kabir,Monitor,Electronics,4,12151.23,0.05,46174.67,9681.46,UPI,Offline
+ORD10354,2025-03-31,Rahul Singh,Delhi,Aarav,Shoes,Clothing,4,2727.75,0.0,10911.0,1949.27,Credit Card,Online
+ORD10355,2025-07-12,Rohan Gupta,Pune,Kabir,Jeans,Clothing,3,1940.15,0.15,4947.38,981.91,Net Banking,Online
+ORD10356,2025-03-27,Diya Singh,Chennai,Ishaan,Office Chair,Furniture,4,6361.23,0.1,22900.43,5878.47,Debit Card,Online
+ORD10357,2025-05-18,Diya Kumar,Bengaluru,Meera,Monitor,Electronics,7,12245.8,0.05,81434.57,14220.47,Credit Card,Online
+ORD10358,2025-08-14,Nikhil Kumar,Chennai,Ananya,Shoes,Clothing,6,2342.59,0.0,14055.54,3018.56,Cash,Offline
+ORD10359,2025-09-06,Nikhil Iyer,Chennai,Diya,Desk,Furniture,6,9855.73,0.05,56177.66,11962.65,Net Banking,Online
+ORD10360,2025-10-13,Meera Reddy,Kolkata,Diya,T-Shirt,Clothing,1,613.75,0.05,583.06,127.98,Debit Card,Online
+ORD10361,2025-01-26,Ananya Nair,Mumbai,Sana,Shoes,Clothing,4,2467.13,0.15,8388.24,2372.03,UPI,Online
+ORD10362,2025-01-06,Diya Gupta,Hyderabad,Ananya,Bookshelf,Furniture,3,5245.45,0.15,13375.9,2566.5,Cash,Online
+ORD10363,2025-04-02,Rahul Kumar,Kolkata,Kabir,T-Shirt,Clothing,5,572.08,0.0,2860.4,1002.24,Cash,Offline
+ORD10364,2025-06-15,Ishaan Nair,Chennai,Kabir,Smartphone,Electronics,4,22205.98,0.2,71059.14,10839.79,Credit Card,Offline
+ORD10365,2025-02-27,Ishaan Nair,Jaipur,Diya,Table,Furniture,1,6600.33,0.05,6270.31,1962.62,UPI,Online
+ORD10366,2025-08-22,Ananya Reddy,Hyderabad,Ananya,Shoes,Clothing,3,2691.53,0.05,7670.86,1625.68,Credit Card,Online
+ORD10367,2025-02-25,Ishaan Iyer,Pune,Kabir,Smartphone,Electronics,5,22688.37,0.05,107769.76,23231.28,Credit Card,Offline
+ORD10368,2025-05-02,Rahul Reddy,Bengaluru,Rohan,Smartphone,Electronics,7,21257.5,0.05,141362.38,46718.98,Credit Card,Online
+ORD10369,2025-09-10,Aarav Patel,Pune,Rohan,Jacket,Clothing,7,3153.15,0.2,17657.64,6258.53,Cash,Offline
+ORD10370,2025-10-11,Ananya Nair,Hyderabad,Aarav,Monitor,Electronics,1,11703.69,0.05,11118.51,3724.85,Credit Card,Offline
+ORD10371,2025-05-03,Aarav Reddy,Delhi,Ishaan,T-Shirt,Clothing,6,625.41,0.15,3189.59,1059.63,Credit Card,Offline
+ORD10372,2025-05-02,Ananya Kumar,Kolkata,Ananya,Laptop,Electronics,4,50272.57,0.0,201090.28,28521.27,UPI,Offline
+ORD10373,2025-01-25,Meera Singh,Hyderabad,Kabir,Laptop,Electronics,6,56108.85,0.1,302987.79,107557.74,Cash,Online
+ORD10374,2025-09-17,Ishaan Gupta,Pune,Ishaan,Shoes,Clothing,2,2851.98,0.1,5133.56,1897.12,Cash,Online
+ORD10375,2025-01-10,Aarav Nair,Hyderabad,Ananya,Bookshelf,Furniture,7,4567.04,0.05,30370.82,10168.7,Cash,Online
+ORD10376,2025-04-16,Ananya Das,Chennai,Sana,Monitor,Electronics,5,11268.07,0.0,56340.35,13302.4,Cash,Online
+ORD10377,2025-04-24,Nikhil Gupta,Jaipur,Sana,Bookshelf,Furniture,1,4468.13,0.2,3574.5,650.59,Cash,Offline
+ORD10378,2025-01-02,Rahul Kumar,Chennai,Sana,Table,Furniture,1,6570.1,0.0,6570.1,2333.75,Net Banking,Offline
+ORD10379,2025-10-26,Rohan Sharma,Bengaluru,Kabir,Jacket,Clothing,2,3358.66,0.05,6381.45,2403.39,Credit Card,Offline
+ORD10380,2025-09-11,Ananya Reddy,Bengaluru,Sana,Shoes,Clothing,3,2412.28,0.15,6151.31,1254.46,Credit Card,Online
+ORD10381,2025-01-06,Ishaan Rao,Jaipur,Diya,Office Chair,Furniture,1,6523.8,0.0,6523.8,2200.44,Credit Card,Online
+ORD10382,2025-11-24,Ishaan Reddy,Jaipur,Rohan,Desk,Furniture,5,9113.34,0.2,36453.36,11009.63,Credit Card,Online
+ORD10383,2025-05-31,Rohan Nair,Mumbai,Sana,Jacket,Clothing,7,3182.45,0.2,17821.72,4209.79,UPI,Online
+ORD10384,2025-04-23,Ishaan Das,Bengaluru,Aarav,Monitor,Electronics,6,12156.76,0.0,72940.56,26213.2,UPI,Online
+ORD10385,2025-04-29,Ishaan Nair,Jaipur,Ishaan,Office Chair,Furniture,2,6095.41,0.15,10362.2,1374.02,Debit Card,Online
+ORD10386,2025-09-15,Ishaan Kumar,Jaipur,Aarav,Jacket,Clothing,4,3404.68,0.05,12937.78,3122.23,Cash,Offline
+ORD10387,2025-01-12,Rahul Reddy,Mumbai,Aarav,Laptop,Electronics,2,50536.53,0.0,101073.06,21622.56,UPI,Online
+ORD10388,2025-09-20,Aarav Nair,Bengaluru,Kabir,Desk,Furniture,5,9142.25,0.05,43425.69,11003.4,Net Banking,Online
+ORD10389,2025-11-14,Pooja Sharma,Pune,Ishaan,Office Chair,Furniture,1,7075.26,0.05,6721.5,2106.89,UPI,Offline
+ORD10390,2025-08-07,Arjun Singh,Kolkata,Rohan,Laptop,Electronics,4,50287.21,0.2,160919.07,21950.05,Debit Card,Online
+ORD10391,2025-04-30,Aarav Nair,Mumbai,Kabir,Laptop,Electronics,6,50619.65,0.0,303717.9,90836.55,Cash,Online
+ORD10392,2025-11-06,Priya Patel,Hyderabad,Ananya,Shoes,Clothing,2,2551.38,0.15,4337.35,1077.04,Debit Card,Online
+ORD10393,2025-07-25,Nikhil Gupta,Bengaluru,Ananya,Laptop,Electronics,2,53533.56,0.05,101713.76,24776.09,Debit Card,Online
+ORD10394,2025-02-27,Kavya Iyer,Chennai,Rohan,Jeans,Clothing,3,1657.26,0.1,4474.6,918.68,Net Banking,Offline
+ORD10395,2025-03-15,Ananya Patel,Bengaluru,Rohan,Table,Furniture,1,6647.18,0.0,6647.18,1957.43,Debit Card,Offline
+ORD10396,2025-09-01,Kavya Singh,Chennai,Ishaan,Jeans,Clothing,2,1734.5,0.05,3295.55,750.93,Cash,Online
+ORD10397,2025-07-12,Aarav Gupta,Kolkata,Aarav,Jeans,Clothing,5,1668.62,0.05,7925.94,1172.22,UPI,Online
+ORD10398,2025-01-04,Aarav Patel,Chennai,Kabir,Bookshelf,Furniture,5,5198.78,0.05,24694.2,3256.92,Debit Card,Offline
+ORD10399,2025-07-10,Ananya Reddy,Bengaluru,Ananya,Bookshelf,Furniture,2,4977.84,0.1,8960.11,1204.44,UPI,Online
+ORD10400,2025-01-11,Sneha Reddy,Hyderabad,Sana,Wallet,Accessories,5,943.28,0.2,3773.12,1360.42,Debit Card,Offline
+ORD10401,2025-10-25,Kavya Rao,Delhi,Ishaan,Headphones,Electronics,6,2511.71,0.2,12056.21,1829.2,Credit Card,Offline
+ORD10402,2025-08-29,Ananya Patel,Delhi,Diya,Headphones,Electronics,6,2316.99,0.1,12511.75,4577.56,Debit Card,Offline
+ORD10403,2025-04-10,Rahul Reddy,Mumbai,Ishaan,Jacket,Clothing,1,3424.18,0.15,2910.55,847.0,UPI,Online
+ORD10404,2025-11-17,Ishaan Singh,Jaipur,Ananya,Headphones,Electronics,7,2712.14,0.15,16137.23,3771.96,Debit Card,Online
+ORD10405,2025-08-06,Priya Kumar,Bengaluru,Kabir,Laptop,Electronics,4,53116.64,0.05,201843.23,76328.59,UPI,Online
+ORD10406,2025-11-17,Rohan Kumar,Jaipur,Kabir,Office Chair,Furniture,1,6287.67,0.1,5658.9,1037.26,UPI,Offline
+ORD10407,2025-04-18,Pooja Reddy,Jaipur,Aarav,Bookshelf,Furniture,1,4353.69,0.2,3482.95,615.11,UPI,Online
+ORD10408,2025-10-16,Diya Iyer,Hyderabad,Rohan,Table,Furniture,4,6489.67,0.05,24660.75,4553.75,Credit Card,Online
+ORD10409,2025-06-20,Kabir Kumar,Delhi,Sana,Monitor,Electronics,7,11854.11,0.05,78829.83,18634.86,Debit Card,Offline
+ORD10410,2025-12-07,Diya Gupta,Jaipur,Rohan,Sunglasses,Accessories,2,1114.15,0.05,2116.89,416.26,Debit Card,Offline
+ORD10411,2025-04-18,Priya Nair,Hyderabad,Ananya,T-Shirt,Clothing,5,629.54,0.0,3147.7,788.26,Net Banking,Offline
+ORD10412,2025-10-25,Kabir Gupta,Jaipur,Meera,Headphones,Electronics,5,2608.53,0.15,11086.25,3082.74,Net Banking,Offline
+ORD10413,2025-06-06,Vikram Das,Pune,Meera,Headphones,Electronics,5,2609.09,0.1,11740.91,2945.73,Credit Card,Offline
+ORD10414,2025-12-27,Nikhil Das,Kolkata,Diya,Shoes,Clothing,1,2845.06,0.2,2276.05,417.89,UPI,Offline
+ORD10415,2025-10-19,Arjun Nair,Mumbai,Sana,Jacket,Clothing,4,3435.67,0.0,13742.68,3861.08,UPI,Offline
+ORD10416,2025-06-26,Aarav Reddy,Pune,Sana,T-Shirt,Clothing,7,545.85,0.0,3820.95,981.59,Credit Card,Offline
+ORD10417,2025-09-25,Arjun Singh,Jaipur,Meera,Headphones,Electronics,5,2327.22,0.05,11054.29,1646.13,Credit Card,Online
+ORD10418,2025-06-25,Ananya Gupta,Pune,Rohan,Desk,Furniture,3,9895.77,0.0,29687.31,4705.11,Credit Card,Online
+ORD10419,2025-07-06,Priya Rao,Delhi,Rohan,Desk,Furniture,3,9538.39,0.05,27184.41,3786.27,Cash,Offline
+ORD10420,2025-03-09,Aarav Rao,Delhi,Kabir,Wallet,Accessories,7,985.2,0.15,5861.94,915.69,Credit Card,Online
+ORD10421,2025-08-07,Kabir Reddy,Kolkata,Meera,Shoes,Clothing,1,2499.67,0.05,2374.69,703.38,Credit Card,Offline
+ORD10422,2025-10-07,Kabir Nair,Jaipur,Kabir,Headphones,Electronics,1,2646.01,0.05,2513.71,483.02,Net Banking,Online
+ORD10423,2025-03-25,Vikram Rao,Hyderabad,Ishaan,Bookshelf,Furniture,6,4600.89,0.15,23464.54,6915.04,UPI,Online
+ORD10424,2025-11-19,Rohan Reddy,Hyderabad,Rohan,Sunglasses,Accessories,6,1199.28,0.05,6835.9,2087.84,Net Banking,Online
+ORD10425,2025-04-02,Meera Kumar,Pune,Meera,Sunglasses,Accessories,1,1021.5,0.0,1021.5,335.33,Credit Card,Offline
+ORD10426,2025-08-08,Kavya Kumar,Bengaluru,Ananya,Wallet,Accessories,7,935.02,0.05,6217.88,2104.55,Debit Card,Offline
+ORD10427,2025-10-11,Nikhil Patel,Pune,Ananya,Headphones,Electronics,4,2667.76,0.1,9603.94,2249.53,Cash,Online
+ORD10428,2025-12-19,Rohan Sharma,Delhi,Kabir,Laptop,Electronics,6,56087.44,0.05,319698.41,72525.05,UPI,Online
+ORD10429,2025-08-29,Ishaan Rao,Hyderabad,Sana,Jacket,Clothing,4,3057.01,0.0,12228.04,2052.88,Cash,Online
+ORD10430,2025-04-01,Nikhil Kumar,Delhi,Diya,Desk,Furniture,2,9646.52,0.05,18328.39,5963.14,Cash,Online
+ORD10431,2025-03-22,Meera Nair,Jaipur,Meera,Headphones,Electronics,2,2458.53,0.15,4179.5,1525.95,Net Banking,Online
+ORD10432,2025-06-03,Diya Singh,Jaipur,Ishaan,Headphones,Electronics,2,2355.61,0.0,4711.22,1324.8,Net Banking,Offline
+ORD10433,2025-12-04,Priya Patel,Bengaluru,Ananya,Laptop,Electronics,3,58197.41,0.15,148403.4,43967.64,UPI,Online
+ORD10434,2025-06-05,Priya Kumar,Bengaluru,Ananya,Headphones,Electronics,7,2493.52,0.0,17454.64,6203.65,Cash,Offline
+ORD10435,2025-03-28,Vikram Nair,Mumbai,Ishaan,Bookshelf,Furniture,1,4896.26,0.0,4896.26,1169.91,Credit Card,Offline
+ORD10436,2025-06-06,Pooja Das,Delhi,Aarav,Laptop,Electronics,1,59216.8,0.0,59216.8,13664.01,UPI,Online
+ORD10437,2025-03-09,Vikram Nair,Jaipur,Rohan,Office Chair,Furniture,5,6420.75,0.1,28893.38,4461.85,Cash,Offline
+ORD10438,2025-09-24,Ishaan Das,Delhi,Rohan,Shoes,Clothing,3,2756.94,0.2,6616.66,1696.82,Cash,Offline
+ORD10439,2025-07-25,Sneha Reddy,Kolkata,Rohan,Bookshelf,Furniture,6,5087.38,0.2,24419.42,7698.97,Net Banking,Online
+ORD10440,2025-07-31,Ananya Iyer,Jaipur,Kabir,Shoes,Clothing,5,2426.99,0.2,9707.96,3045.34,Cash,Online
+ORD10441,2025-02-10,Sneha Patel,Bengaluru,Kabir,Smartphone,Electronics,2,23568.58,0.1,42423.44,15126.69,Net Banking,Offline
+ORD10442,2025-01-31,Rahul Rao,Bengaluru,Ishaan,Smartphone,Electronics,7,22050.74,0.05,146637.42,27077.9,Debit Card,Online
+ORD10443,2025-05-28,Diya Kumar,Chennai,Kabir,Laptop,Electronics,7,51315.86,0.2,287368.82,84774.07,UPI,Online
+ORD10444,2025-05-04,Sana Nair,Mumbai,Sana,Table,Furniture,2,7433.35,0.1,13380.03,1814.78,Cash,Offline
+ORD10445,2025-02-08,Pooja Das,Hyderabad,Meera,Jeans,Clothing,4,1873.6,0.0,7494.4,1370.83,Net Banking,Online
+ORD10446,2025-07-11,Nikhil Kumar,Delhi,Sana,Monitor,Electronics,3,13026.86,0.2,31264.46,10840.97,UPI,Online
+ORD10447,2025-07-18,Rahul Rao,Kolkata,Sana,Office Chair,Furniture,1,6049.58,0.1,5444.62,1144.44,Debit Card,Online
+ORD10448,2025-03-17,Aarav Reddy,Mumbai,Sana,Smartphone,Electronics,2,21174.51,0.0,42349.02,15870.82,Cash,Offline
+ORD10449,2025-03-22,Aarav Iyer,Mumbai,Ishaan,Watch,Accessories,6,3547.43,0.0,21284.58,4966.57,Credit Card,Offline
+ORD10450,2025-09-08,Diya Singh,Delhi,Aarav,Smartphone,Electronics,2,23500.16,0.15,39950.27,8660.6,Debit Card,Offline
+ORD10451,2025-08-13,Ananya Rao,Delhi,Kabir,Desk,Furniture,2,8690.12,0.2,13904.19,3026.47,Debit Card,Offline
+ORD10452,2025-06-10,Kabir Patel,Bengaluru,Sana,Smartphone,Electronics,1,22816.61,0.0,22816.61,3953.96,Net Banking,Offline
+ORD10453,2025-08-21,Sneha Singh,Chennai,Aarav,T-Shirt,Clothing,5,655.09,0.1,2947.91,558.91,Credit Card,Offline
+ORD10454,2025-05-14,Kabir Gupta,Chennai,Meera,Smartphone,Electronics,7,21520.23,0.1,135577.45,43768.28,Cash,Offline
+ORD10455,2025-03-22,Pooja Singh,Bengaluru,Ishaan,Laptop,Electronics,4,49810.41,0.1,179317.48,52116.0,Debit Card,Online
+ORD10456,2025-06-20,Kavya Reddy,Delhi,Ananya,Jeans,Clothing,5,1753.43,0.0,8767.15,3077.31,Cash,Online
+ORD10457,2025-07-10,Nikhil Rao,Pune,Ananya,Laptop,Electronics,7,49719.78,0.05,330636.54,63963.57,Debit Card,Online
+ORD10458,2025-12-27,Arjun Reddy,Kolkata,Sana,Monitor,Electronics,5,12838.54,0.2,51354.16,16112.84,Debit Card,Offline
+ORD10459,2025-11-15,Ishaan Singh,Chennai,Meera,Table,Furniture,7,7372.92,0.05,49029.92,13531.41,UPI,Offline
+ORD10460,2025-07-13,Ananya Gupta,Delhi,Rohan,Shoes,Clothing,2,2534.67,0.1,4562.41,769.43,Cash,Offline
+ORD10461,2025-03-06,Rohan Rao,Delhi,Ananya,Office Chair,Furniture,4,6975.06,0.05,26505.23,7343.61,Debit Card,Online
+ORD10462,2025-03-21,Diya Patel,Bengaluru,Rohan,Bookshelf,Furniture,4,5152.17,0.05,19578.25,2741.63,Credit Card,Offline
+ORD10463,2025-03-27,Arjun Iyer,Hyderabad,Rohan,T-Shirt,Clothing,1,649.19,0.1,584.27,132.99,Debit Card,Online
+ORD10464,2025-08-25,Nikhil Reddy,Kolkata,Diya,Desk,Furniture,3,8995.85,0.0,26987.55,9742.76,Credit Card,Offline
+ORD10465,2025-11-09,Rohan Reddy,Mumbai,Ishaan,Laptop,Electronics,7,51807.37,0.0,362651.59,55234.03,Net Banking,Offline
+ORD10466,2025-01-26,Rahul Reddy,Hyderabad,Meera,Shoes,Clothing,1,2648.54,0.2,2118.83,283.5,Credit Card,Online
+ORD10467,2025-06-04,Ananya Das,Chennai,Diya,Laptop,Electronics,5,52512.33,0.05,249433.57,88924.74,Debit Card,Online
+ORD10468,2025-02-22,Rahul Patel,Jaipur,Aarav,Backpack,Accessories,5,1406.13,0.0,7030.65,2532.06,Cash,Online
+ORD10469,2025-03-18,Meera Sharma,Bengaluru,Diya,Table,Furniture,5,6605.77,0.05,31377.41,7181.53,UPI,Online
+ORD10470,2025-12-28,Sneha Sharma,Kolkata,Ishaan,Office Chair,Furniture,1,7145.14,0.2,5716.11,1543.34,UPI,Online
+ORD10471,2025-08-24,Sneha Patel,Bengaluru,Ananya,Headphones,Electronics,1,2476.6,0.05,2352.77,783.73,Net Banking,Online
+ORD10472,2025-03-09,Meera Das,Bengaluru,Ishaan,Office Chair,Furniture,4,6493.89,0.0,25975.56,8779.47,Net Banking,Online
+ORD10473,2025-10-24,Ananya Nair,Hyderabad,Ishaan,Wallet,Accessories,1,911.73,0.1,820.56,258.35,Cash,Offline
+ORD10474,2025-04-25,Kabir Das,Pune,Sana,Laptop,Electronics,3,59426.07,0.15,151536.48,20276.79,Cash,Online
+ORD10475,2025-10-24,Diya Sharma,Mumbai,Sana,Watch,Accessories,4,3398.54,0.1,12234.74,2911.91,Credit Card,Offline
+ORD10476,2025-10-27,Rahul Nair,Kolkata,Meera,Table,Furniture,1,7117.04,0.15,6049.48,2086.02,Debit Card,Online
+ORD10477,2025-03-08,Rahul Reddy,Delhi,Meera,Smartphone,Electronics,2,21413.59,0.1,38544.46,5130.39,Debit Card,Offline
+ORD10478,2025-04-17,Ananya Nair,Pune,Sana,Sunglasses,Accessories,2,1199.75,0.05,2279.53,392.03,Cash,Online
+ORD10479,2025-10-26,Nikhil Gupta,Chennai,Kabir,T-Shirt,Clothing,1,634.7,0.05,602.97,120.14,Credit Card,Online
+ORD10480,2025-03-05,Kabir Singh,Hyderabad,Diya,Bookshelf,Furniture,7,4347.91,0.05,28913.6,6106.72,Net Banking,Online
+ORD10481,2025-11-18,Nikhil Patel,Delhi,Aarav,Desk,Furniture,2,9412.69,0.05,17884.11,4284.37,Cash,Online
+ORD10482,2025-02-06,Ishaan Patel,Chennai,Ishaan,Laptop,Electronics,4,57912.94,0.15,196904.0,65277.93,Credit Card,Offline
+ORD10483,2025-06-10,Arjun Rao,Bengaluru,Ishaan,Jeans,Clothing,5,1945.87,0.05,9242.88,1929.2,Net Banking,Offline
+ORD10484,2025-09-23,Priya Gupta,Jaipur,Kabir,T-Shirt,Clothing,1,649.84,0.1,584.86,173.34,Cash,Offline
+ORD10485,2025-07-10,Ananya Iyer,Jaipur,Rohan,Jeans,Clothing,2,1832.22,0.15,3114.77,926.1,Cash,Offline
+ORD10486,2025-12-30,Arjun Iyer,Delhi,Ananya,Table,Furniture,3,6699.69,0.1,18089.16,4619.77,Cash,Offline
+ORD10487,2025-02-15,Arjun Sharma,Kolkata,Kabir,T-Shirt,Clothing,3,601.24,0.1,1623.35,608.28,Cash,Online
+ORD10488,2025-07-13,Kabir Patel,Hyderabad,Aarav,Table,Furniture,1,6528.22,0.05,6201.81,1591.71,UPI,Offline
+ORD10489,2025-06-22,Ananya Iyer,Delhi,Aarav,Office Chair,Furniture,3,6174.98,0.1,16672.45,4436.76,UPI,Online
+ORD10490,2025-06-14,Arjun Gupta,Bengaluru,Meera,Monitor,Electronics,5,11297.69,0.1,50839.61,15614.89,UPI,Offline
+ORD10491,2025-11-19,Pooja Patel,Pune,Ishaan,Headphones,Electronics,1,2452.08,0.1,2206.87,574.93,Net Banking,Online
+ORD10492,2025-07-22,Rahul Gupta,Chennai,Sana,Jeans,Clothing,1,1840.23,0.2,1472.18,309.1,Cash,Online
+ORD10493,2025-11-30,Ishaan Reddy,Hyderabad,Ananya,Jeans,Clothing,4,1950.77,0.15,6632.62,2340.82,Debit Card,Online
+ORD10494,2025-07-21,Nikhil Reddy,Hyderabad,Ananya,T-Shirt,Clothing,7,640.31,0.05,4258.06,1043.32,Cash,Online
+ORD10495,2025-01-11,Sneha Nair,Kolkata,Diya,Headphones,Electronics,2,2653.12,0.0,5306.24,1168.69,UPI,Offline
+ORD10496,2025-03-15,Rohan Reddy,Delhi,Rohan,Office Chair,Furniture,6,6759.05,0.05,38526.58,10138.96,UPI,Online
+ORD10497,2025-04-23,Aarav Iyer,Bengaluru,Meera,Jeans,Clothing,1,1971.32,0.1,1774.19,590.36,UPI,Offline
+ORD10498,2025-08-09,Sneha Nair,Pune,Aarav,Backpack,Accessories,5,1309.41,0.1,5892.35,1847.23,Debit Card,Offline
+ORD10499,2025-06-18,Arjun Das,Pune,Sana,Jacket,Clothing,1,2990.0,0.05,2840.5,438.23,Cash,Offline
+ORD10500,2025-07-05,Rohan Sharma,Jaipur,Diya,Table,Furniture,4,7513.93,0.05,28552.93,4506.59,Cash,Offline
+ORD10501,2025-09-04,Diya Gupta,Hyderabad,Rohan,Desk,Furniture,2,8436.16,0.1,15185.09,2429.51,Debit Card,Offline
+ORD10502,2025-12-17,Nikhil Das,Pune,Rohan,Monitor,Electronics,5,12930.43,0.05,61419.54,10293.52,Credit Card,Online
+ORD10503,2025-02-16,Vikram Iyer,Kolkata,Aarav,Jacket,Clothing,6,3364.44,0.2,16149.31,4127.55,Credit Card,Offline
+ORD10504,2025-11-09,Pooja Kumar,Chennai,Rohan,Office Chair,Furniture,7,6225.83,0.1,39222.73,14829.7,Cash,Online
+ORD10505,2025-11-26,Priya Reddy,Hyderabad,Ishaan,Sunglasses,Accessories,2,1190.15,0.0,2380.3,289.18,UPI,Online
+ORD10506,2025-10-23,Pooja Singh,Bengaluru,Sana,T-Shirt,Clothing,4,588.36,0.05,2235.77,507.04,Net Banking,Online
+ORD10507,2025-05-23,Arjun Reddy,Bengaluru,Kabir,T-Shirt,Clothing,7,582.04,0.0,4074.28,1415.15,Net Banking,Online
+ORD10508,2025-10-19,Ananya Das,Mumbai,Ananya,Bookshelf,Furniture,7,4568.25,0.15,27181.09,10307.18,Net Banking,Offline
+ORD10509,2025-09-06,Aarav Gupta,Chennai,Ananya,Sunglasses,Accessories,3,1171.33,0.1,3162.59,693.18,Debit Card,Online
+ORD10510,2025-11-03,Sana Sharma,Jaipur,Meera,T-Shirt,Clothing,3,650.44,0.0,1951.32,264.74,UPI,Offline
+ORD10511,2025-11-23,Ishaan Sharma,Hyderabad,Sana,Smartphone,Electronics,1,19909.77,0.1,17918.79,3028.0,Debit Card,Online
+ORD10512,2025-12-13,Ananya Gupta,Delhi,Diya,T-Shirt,Clothing,3,631.92,0.15,1611.4,394.64,Net Banking,Online
+ORD10513,2025-07-08,Sana Das,Mumbai,Sana,Jacket,Clothing,1,3451.19,0.1,3106.07,411.33,Cash,Offline
+ORD10514,2025-08-29,Kabir Rao,Kolkata,Rohan,Office Chair,Furniture,7,7122.45,0.1,44871.44,15672.96,Debit Card,Online
+ORD10515,2025-12-10,Priya Patel,Chennai,Meera,Office Chair,Furniture,2,6004.48,0.1,10808.06,3641.62,Cash,Offline
+ORD10516,2025-01-10,Meera Rao,Hyderabad,Kabir,Backpack,Accessories,2,1406.16,0.05,2671.7,858.9,Debit Card,Offline
+ORD10517,2025-02-14,Vikram Patel,Delhi,Diya,Headphones,Electronics,2,2610.07,0.1,4698.13,1539.75,Cash,Online
+ORD10518,2025-03-07,Rahul Iyer,Kolkata,Sana,Desk,Furniture,5,9461.73,0.0,47308.65,8403.97,Debit Card,Online
+ORD10519,2025-05-16,Nikhil Iyer,Chennai,Meera,Monitor,Electronics,4,12229.31,0.2,39133.79,11049.13,Credit Card,Offline
+ORD10520,2025-02-24,Pooja Sharma,Bengaluru,Aarav,T-Shirt,Clothing,2,570.84,0.15,970.43,233.85,Cash,Offline
+ORD10521,2025-04-03,Kabir Singh,Chennai,Rohan,Headphones,Electronics,2,2556.8,0.0,5113.6,1155.81,UPI,Online
+ORD10522,2025-04-23,Sneha Singh,Hyderabad,Rohan,Laptop,Electronics,7,59421.5,0.15,353557.92,100155.54,Net Banking,Offline
+ORD10523,2025-02-25,Nikhil Das,Jaipur,Rohan,Smartphone,Electronics,3,21127.86,0.0,63383.58,18899.79,UPI,Offline
+ORD10524,2025-06-28,Priya Nair,Delhi,Sana,Desk,Furniture,4,9098.5,0.0,36394.0,5860.05,Net Banking,Offline
+ORD10525,2025-09-15,Kavya Iyer,Mumbai,Sana,Office Chair,Furniture,3,6043.67,0.1,16317.91,6010.13,Debit Card,Online
+ORD10526,2025-03-05,Pooja Nair,Jaipur,Diya,Watch,Accessories,5,3255.92,0.0,16279.6,3398.9,UPI,Offline
+ORD10527,2025-05-15,Arjun Gupta,Chennai,Sana,Laptop,Electronics,5,49945.49,0.05,237241.08,49775.98,Net Banking,Online
+ORD10528,2025-08-21,Priya Patel,Bengaluru,Kabir,Table,Furniture,7,7618.2,0.0,53327.4,8278.7,UPI,Online
+ORD10529,2025-09-30,Diya Sharma,Bengaluru,Aarav,Monitor,Electronics,4,12059.81,0.15,41003.35,4961.69,Credit Card,Offline
+ORD10530,2025-11-09,Vikram Das,Kolkata,Meera,Desk,Furniture,2,9487.01,0.0,18974.02,4965.39,UPI,Online
+ORD10531,2025-10-02,Priya Iyer,Delhi,Kabir,Table,Furniture,3,6750.31,0.15,17213.29,5102.64,Net Banking,Offline
+ORD10532,2025-04-20,Pooja Patel,Pune,Aarav,Laptop,Electronics,2,54243.36,0.05,103062.38,18713.18,Debit Card,Online
+ORD10533,2025-12-19,Rahul Gupta,Chennai,Ananya,Shoes,Clothing,6,2721.34,0.1,14695.24,2817.23,Debit Card,Offline
+ORD10534,2025-08-27,Aarav Das,Mumbai,Kabir,Monitor,Electronics,5,11955.55,0.1,53799.97,19184.3,Cash,Online
+ORD10535,2025-02-22,Sana Singh,Bengaluru,Sana,Table,Furniture,1,6522.67,0.2,5218.14,1313.39,Net Banking,Online
+ORD10536,2025-04-14,Ananya Das,Bengaluru,Ishaan,Jeans,Clothing,4,1645.38,0.1,5923.37,2248.37,UPI,Offline
+ORD10537,2025-12-31,Meera Sharma,Bengaluru,Ananya,Jacket,Clothing,6,2895.67,0.1,15636.62,1916.46,Net Banking,Online
+ORD10538,2025-10-03,Arjun Kumar,Hyderabad,Ananya,T-Shirt,Clothing,7,544.46,0.1,3430.1,789.86,Net Banking,Online
+ORD10539,2025-11-01,Ananya Singh,Hyderabad,Sana,Desk,Furniture,6,8443.16,0.15,43060.12,15477.62,Cash,Offline
+ORD10540,2025-12-25,Kabir Nair,Hyderabad,Sana,Sunglasses,Accessories,6,1137.84,0.15,5802.98,1442.06,UPI,Offline
+ORD10541,2025-02-18,Pooja Gupta,Mumbai,Diya,Monitor,Electronics,4,12551.57,0.0,50206.28,16319.63,UPI,Offline
+ORD10542,2025-08-16,Sana Das,Pune,Ishaan,Desk,Furniture,4,9761.43,0.2,31236.58,6577.12,Net Banking,Offline
+ORD10543,2025-01-27,Rahul Iyer,Mumbai,Kabir,Headphones,Electronics,1,2736.63,0.15,2326.14,700.29,Credit Card,Offline
+ORD10544,2025-07-20,Rahul Nair,Kolkata,Sana,Smartphone,Electronics,4,21765.03,0.1,78354.11,25387.29,Net Banking,Offline
+ORD10545,2025-03-07,Rohan Kumar,Bengaluru,Diya,Headphones,Electronics,5,2674.73,0.05,12704.97,4183.27,Debit Card,Offline
+ORD10546,2025-08-25,Ishaan Reddy,Jaipur,Diya,Smartphone,Electronics,5,20033.34,0.05,95158.36,19094.9,Debit Card,Online
+ORD10547,2025-09-10,Nikhil Reddy,Chennai,Kabir,Laptop,Electronics,4,49928.55,0.05,189728.49,23023.76,Credit Card,Offline
+ORD10548,2025-10-20,Vikram Gupta,Mumbai,Ananya,Watch,Accessories,4,3238.37,0.0,12953.48,3518.81,UPI,Online
+ORD10549,2025-03-01,Diya Rao,Delhi,Aarav,Jeans,Clothing,2,1867.01,0.2,2987.22,781.93,Debit Card,Offline
+ORD10550,2025-11-16,Pooja Sharma,Kolkata,Ishaan,Table,Furniture,3,6874.13,0.0,20622.39,6193.22,UPI,Offline
+ORD10551,2025-09-19,Pooja Nair,Hyderabad,Ishaan,Laptop,Electronics,1,50956.24,0.0,50956.24,7775.66,Cash,Online
+ORD10552,2025-05-07,Vikram Iyer,Hyderabad,Meera,Wallet,Accessories,3,861.39,0.05,2454.96,386.14,Cash,Online
+ORD10553,2025-03-03,Ananya Patel,Delhi,Ananya,Shoes,Clothing,6,2547.97,0.1,13759.04,3796.74,Cash,Online
+ORD10554,2025-05-05,Kavya Sharma,Delhi,Meera,Table,Furniture,6,7017.97,0.0,42107.82,12750.08,Debit Card,Online
+ORD10555,2025-06-10,Priya Sharma,Chennai,Kabir,Desk,Furniture,6,8542.67,0.1,46130.42,6720.87,Credit Card,Online
+ORD10556,2025-02-24,Pooja Das,Kolkata,Aarav,Bookshelf,Furniture,3,4748.92,0.1,12822.08,3981.17,Cash,Online
+ORD10557,2025-05-28,Nikhil Reddy,Bengaluru,Sana,Jeans,Clothing,2,1837.86,0.05,3491.93,1039.62,Credit Card,Offline
+ORD10558,2025-09-06,Priya Patel,Hyderabad,Diya,Shoes,Clothing,6,2365.76,0.0,14194.56,3038.08,Debit Card,Offline
+ORD10559,2025-05-25,Kavya Nair,Hyderabad,Ananya,Headphones,Electronics,1,2268.22,0.05,2154.81,473.08,UPI,Online
+ORD10560,2025-06-26,Rahul Nair,Mumbai,Aarav,Bookshelf,Furniture,2,5207.16,0.1,9372.89,2550.07,Net Banking,Offline
+ORD10561,2025-09-04,Rohan Singh,Pune,Aarav,Table,Furniture,4,7807.63,0.1,28107.47,7476.98,Debit Card,Offline
+ORD10562,2025-08-24,Pooja Sharma,Kolkata,Aarav,T-Shirt,Clothing,1,587.68,0.0,587.68,155.08,Debit Card,Online
+ORD10563,2025-12-03,Nikhil Patel,Delhi,Meera,Monitor,Electronics,2,12373.18,0.05,23509.04,2835.46,Net Banking,Offline
+ORD10564,2025-10-01,Kavya Sharma,Kolkata,Ishaan,Monitor,Electronics,5,11128.4,0.1,50077.8,12635.57,Net Banking,Offline
+ORD10565,2025-07-23,Vikram Singh,Mumbai,Diya,Laptop,Electronics,2,51562.85,0.05,97969.41,15764.38,Credit Card,Online
+ORD10566,2025-10-25,Ananya Rao,Mumbai,Rohan,Office Chair,Furniture,4,6798.59,0.05,25834.64,5822.54,UPI,Offline
+ORD10567,2025-03-22,Meera Iyer,Delhi,Ananya,Shoes,Clothing,4,2829.12,0.05,10750.66,4040.76,Debit Card,Offline
+ORD10568,2025-04-11,Rohan Rao,Kolkata,Diya,Jacket,Clothing,4,3305.54,0.1,11899.94,3249.48,Net Banking,Online
+ORD10569,2025-08-10,Sneha Reddy,Bengaluru,Sana,Shoes,Clothing,7,2648.68,0.05,17613.72,3568.62,Net Banking,Offline
+ORD10570,2025-02-14,Rahul Patel,Pune,Meera,Laptop,Electronics,6,51216.09,0.15,261202.06,70395.2,Credit Card,Online
+ORD10571,2025-01-13,Meera Kumar,Pune,Aarav,Headphones,Electronics,1,2577.96,0.0,2577.96,459.88,Net Banking,Online
+ORD10572,2025-12-13,Arjun Patel,Kolkata,Rohan,Laptop,Electronics,1,54593.51,0.1,49134.16,18373.83,UPI,Offline
+ORD10573,2025-05-26,Meera Patel,Mumbai,Ananya,Monitor,Electronics,6,12389.31,0.0,74335.86,22577.47,Cash,Online
+ORD10574,2025-09-11,Vikram Patel,Delhi,Sana,Smartphone,Electronics,4,22371.67,0.1,80538.01,18994.96,Credit Card,Online
+ORD10575,2025-09-13,Kavya Reddy,Kolkata,Kabir,Bookshelf,Furniture,2,4892.96,0.1,8807.33,2567.53,UPI,Online
+ORD10576,2025-12-31,Arjun Patel,Pune,Sana,Bookshelf,Furniture,5,4536.02,0.05,21546.1,5710.84,Credit Card,Online
+ORD10577,2025-08-19,Rohan Gupta,Chennai,Ananya,Monitor,Electronics,4,12933.09,0.15,43972.51,11006.52,Net Banking,Online
+ORD10578,2025-11-17,Vikram Reddy,Chennai,Meera,Jacket,Clothing,3,2957.88,0.1,7986.28,2584.8,UPI,Online
+ORD10579,2025-08-03,Nikhil Reddy,Mumbai,Ananya,Sunglasses,Accessories,3,1169.28,0.1,3157.06,651.43,Credit Card,Offline
+ORD10580,2025-11-18,Rahul Rao,Bengaluru,Sana,Laptop,Electronics,5,54718.2,0.05,259911.45,84162.15,Credit Card,Online
+ORD10581,2025-08-24,Ishaan Iyer,Bengaluru,Ananya,Shoes,Clothing,5,2749.53,0.05,13060.27,2820.14,Cash,Offline
+ORD10582,2025-11-10,Nikhil Singh,Delhi,Kabir,Headphones,Electronics,3,2276.68,0.1,6147.04,763.5,UPI,Offline
+ORD10583,2025-08-14,Meera Gupta,Jaipur,Sana,Shoes,Clothing,5,2699.39,0.0,13496.95,2525.64,Credit Card,Offline
+ORD10584,2025-03-30,Sneha Reddy,Hyderabad,Meera,Backpack,Accessories,4,1361.05,0.1,4899.78,1659.68,Debit Card,Online
+ORD10585,2025-08-14,Priya Singh,Pune,Kabir,Smartphone,Electronics,1,21429.98,0.05,20358.48,7571.31,UPI,Online
+ORD10586,2025-08-01,Vikram Gupta,Bengaluru,Ananya,Watch,Accessories,7,3438.38,0.05,22865.23,7450.57,UPI,Offline
+ORD10587,2025-08-08,Rahul Singh,Chennai,Diya,Headphones,Electronics,3,2330.31,0.05,6641.38,1949.05,Net Banking,Online
+ORD10588,2025-11-09,Sana Patel,Jaipur,Diya,Laptop,Electronics,3,57241.47,0.05,163138.19,36733.84,Net Banking,Online
+ORD10589,2025-08-22,Ishaan Nair,Hyderabad,Sana,Bookshelf,Furniture,5,4529.42,0.1,20382.39,3681.39,Debit Card,Offline
+ORD10590,2025-09-14,Diya Patel,Jaipur,Sana,Shoes,Clothing,6,2549.48,0.0,15296.88,3697.83,Cash,Online
+ORD10591,2025-08-06,Nikhil Kumar,Kolkata,Rohan,Monitor,Electronics,4,11968.1,0.1,43085.16,11472.04,Net Banking,Online
+ORD10592,2025-08-11,Arjun Sharma,Hyderabad,Aarav,Jacket,Clothing,3,3158.33,0.05,9001.24,2034.99,Net Banking,Offline
+ORD10593,2025-10-08,Meera Singh,Jaipur,Ananya,Monitor,Electronics,4,12275.97,0.0,49103.88,7223.67,Cash,Online
+ORD10594,2025-04-26,Priya Patel,Kolkata,Kabir,Laptop,Electronics,2,53877.46,0.0,107754.92,12961.65,Net Banking,Online
+ORD10595,2025-07-16,Kavya Singh,Bengaluru,Aarav,Sunglasses,Accessories,2,1082.77,0.1,1948.99,679.66,Debit Card,Offline
+ORD10596,2025-01-21,Kabir Reddy,Chennai,Ananya,Jacket,Clothing,4,2987.92,0.0,11951.68,3603.03,Credit Card,Offline
+ORD10597,2025-05-31,Sana Patel,Mumbai,Ananya,T-Shirt,Clothing,3,573.15,0.1,1547.5,469.63,Debit Card,Offline
+ORD10598,2025-06-28,Kavya Reddy,Mumbai,Rohan,Monitor,Electronics,3,11158.83,0.05,31802.67,6153.79,Debit Card,Online
+ORD10599,2025-10-01,Nikhil Gupta,Bengaluru,Kabir,Monitor,Electronics,7,11792.65,0.15,70166.27,19068.28,Debit Card,Online
+ORD10600,2025-05-13,Nikhil Das,Delhi,Kabir,Table,Furniture,4,7912.55,0.1,28485.18,5718.72,Net Banking,Offline
+ORD10601,2025-03-21,Ananya Gupta,Chennai,Kabir,Shoes,Clothing,3,2351.86,0.1,6350.02,1050.15,Credit Card,Offline
+ORD10602,2025-03-04,Diya Reddy,Hyderabad,Ananya,Jacket,Clothing,3,3271.78,0.15,8343.04,1139.89,UPI,Offline
+ORD10603,2025-02-08,Kabir Patel,Delhi,Kabir,Shoes,Clothing,1,2603.2,0.1,2342.88,703.39,Debit Card,Offline
+ORD10604,2025-03-20,Nikhil Reddy,Pune,Diya,Office Chair,Furniture,1,7041.7,0.2,5633.36,1701.79,Credit Card,Online
+ORD10605,2025-05-05,Kavya Iyer,Delhi,Aarav,Sunglasses,Accessories,4,1002.19,0.0,4008.76,1286.32,Debit Card,Offline
+ORD10606,2025-05-01,Priya Gupta,Kolkata,Ishaan,Watch,Accessories,2,3734.46,0.15,6348.58,1614.65,UPI,Offline
+ORD10607,2025-06-03,Sana Singh,Delhi,Ishaan,Monitor,Electronics,4,11321.6,0.0,45286.4,17164.97,Debit Card,Online
+ORD10608,2025-12-09,Rohan Iyer,Delhi,Ishaan,Watch,Accessories,4,3237.96,0.05,12304.25,2599.89,Credit Card,Offline
+ORD10609,2025-12-11,Aarav Iyer,Chennai,Ananya,Monitor,Electronics,3,12519.44,0.1,33802.49,5487.0,UPI,Online
+ORD10610,2025-07-04,Priya Sharma,Chennai,Sana,Laptop,Electronics,1,55311.46,0.1,49780.31,13934.64,Credit Card,Online
+ORD10611,2025-09-29,Priya Patel,Pune,Sana,Watch,Accessories,1,3521.33,0.15,2993.13,691.87,UPI,Online
+ORD10612,2025-12-22,Meera Singh,Jaipur,Ishaan,Wallet,Accessories,1,889.75,0.05,845.26,155.65,Cash,Online
+ORD10613,2025-05-02,Nikhil Reddy,Hyderabad,Sana,Smartphone,Electronics,4,20548.55,0.0,82194.2,30120.63,UPI,Offline
+ORD10614,2025-12-18,Meera Kumar,Delhi,Aarav,Smartphone,Electronics,1,23808.34,0.05,22617.92,5955.97,Credit Card,Online
+ORD10615,2025-06-06,Ananya Iyer,Mumbai,Ananya,Smartphone,Electronics,1,22267.79,0.0,22267.79,7865.83,UPI,Online
+ORD10616,2025-03-28,Sana Rao,Kolkata,Sana,Laptop,Electronics,1,58302.73,0.2,46642.18,12801.15,Debit Card,Offline
+ORD10617,2025-12-22,Rohan Reddy,Bengaluru,Ananya,Smartphone,Electronics,1,21725.49,0.1,19552.94,6724.96,Credit Card,Offline
+ORD10618,2025-07-05,Diya Rao,Pune,Aarav,Jeans,Clothing,1,1692.52,0.0,1692.52,281.49,Credit Card,Online
+ORD10619,2025-10-29,Kabir Singh,Chennai,Ananya,Jeans,Clothing,6,1935.29,0.1,10450.57,2822.12,Cash,Online
+ORD10620,2025-11-20,Nikhil Gupta,Chennai,Ananya,Headphones,Electronics,7,2434.23,0.0,17039.61,5022.44,UPI,Online
+ORD10621,2025-12-26,Vikram Nair,Delhi,Ananya,Wallet,Accessories,7,958.54,0.15,5703.31,1600.99,Cash,Offline
+ORD10622,2025-12-16,Pooja Reddy,Kolkata,Aarav,T-Shirt,Clothing,6,576.32,0.2,2766.34,779.06,UPI,Offline
+ORD10623,2025-07-17,Kavya Kumar,Pune,Ananya,Table,Furniture,3,7356.17,0.05,20965.08,5522.77,Cash,Offline
+ORD10624,2025-03-30,Diya Das,Kolkata,Sana,Wallet,Accessories,5,857.21,0.0,4286.05,1011.31,Debit Card,Online
+ORD10625,2025-12-16,Rohan Kumar,Mumbai,Ananya,Smartphone,Electronics,5,24194.26,0.05,114922.73,38174.69,Credit Card,Offline
+ORD10626,2025-05-06,Aarav Rao,Kolkata,Ishaan,Jeans,Clothing,5,1762.58,0.0,8812.9,1245.57,Debit Card,Online
+ORD10627,2025-12-03,Priya Patel,Jaipur,Kabir,Shoes,Clothing,7,2361.4,0.0,16529.8,5652.18,Debit Card,Online
+ORD10628,2025-09-29,Rohan Iyer,Bengaluru,Sana,Jeans,Clothing,2,1708.83,0.0,3417.66,980.76,Cash,Offline
+ORD10629,2025-09-16,Priya Gupta,Bengaluru,Meera,T-Shirt,Clothing,2,580.76,0.0,1161.52,179.02,UPI,Offline
+ORD10630,2025-09-01,Arjun Das,Pune,Sana,Jacket,Clothing,1,3010.42,0.2,2408.34,443.57,Cash,Offline
+ORD10631,2025-06-01,Rahul Sharma,Hyderabad,Kabir,Wallet,Accessories,5,885.0,0.05,4203.75,702.19,UPI,Offline
+ORD10632,2025-12-14,Aarav Kumar,Delhi,Diya,Sunglasses,Accessories,3,1084.13,0.15,2764.53,455.21,Debit Card,Offline
+ORD10633,2025-09-26,Sneha Reddy,Chennai,Rohan,Headphones,Electronics,5,2575.11,0.1,11588.0,3633.26,Net Banking,Online
+ORD10634,2025-10-13,Rahul Sharma,Chennai,Diya,T-Shirt,Clothing,7,562.67,0.0,3938.69,698.85,Debit Card,Online
+ORD10635,2025-02-13,Kabir Das,Mumbai,Ishaan,Backpack,Accessories,4,1368.55,0.2,4379.36,1136.16,Credit Card,Online
+ORD10636,2025-01-15,Sneha Reddy,Hyderabad,Rohan,Jeans,Clothing,1,1865.45,0.0,1865.45,522.52,Credit Card,Offline
+ORD10637,2025-02-10,Vikram Das,Bengaluru,Rohan,Office Chair,Furniture,2,6144.46,0.15,10445.58,3242.43,UPI,Offline
+ORD10638,2025-01-12,Pooja Kumar,Jaipur,Meera,Bookshelf,Furniture,3,5241.54,0.0,15724.62,4530.49,Cash,Offline
+ORD10639,2025-08-24,Nikhil Reddy,Delhi,Aarav,Monitor,Electronics,7,12350.37,0.2,69162.07,11583.17,Credit Card,Online
+ORD10640,2025-06-05,Ananya Patel,Hyderabad,Ananya,Jeans,Clothing,3,1883.4,0.0,5650.2,927.78,Cash,Online
+ORD10641,2025-06-23,Rohan Patel,Kolkata,Meera,Smartphone,Electronics,6,23402.29,0.1,126372.37,16461.53,Credit Card,Offline
+ORD10642,2025-01-03,Pooja Nair,Delhi,Rohan,Bookshelf,Furniture,1,4871.48,0.1,4384.33,1467.07,UPI,Online
+ORD10643,2025-01-16,Diya Iyer,Pune,Ishaan,Jeans,Clothing,2,1642.87,0.1,2957.17,1038.62,UPI,Online
+ORD10644,2025-02-21,Rahul Sharma,Delhi,Ananya,Shoes,Clothing,4,2609.56,0.0,10438.24,2249.77,Cash,Online
+ORD10645,2025-08-29,Pooja Iyer,Hyderabad,Aarav,T-Shirt,Clothing,1,565.15,0.05,536.89,124.02,UPI,Online
+ORD10646,2025-11-19,Rahul Rao,Pune,Sana,Desk,Furniture,1,9742.65,0.15,8281.25,2838.59,Debit Card,Online
+ORD10647,2025-12-01,Pooja Kumar,Bengaluru,Diya,Shoes,Clothing,2,2508.18,0.15,4263.91,1342.57,UPI,Offline
+ORD10648,2025-07-04,Arjun Kumar,Hyderabad,Diya,Smartphone,Electronics,5,20295.95,0.1,91331.78,13930.49,Debit Card,Online
+ORD10649,2025-09-25,Sana Kumar,Hyderabad,Diya,T-Shirt,Clothing,5,552.14,0.1,2484.63,641.77,Net Banking,Offline
+ORD10650,2025-02-23,Meera Rao,Mumbai,Sana,Laptop,Electronics,4,55772.12,0.05,211934.06,66783.63,UPI,Online
+ORD10651,2025-09-24,Sana Rao,Kolkata,Kabir,Sunglasses,Accessories,3,1033.6,0.2,2480.64,419.86,Debit Card,Offline
+ORD10652,2025-10-02,Sneha Sharma,Hyderabad,Ananya,Jeans,Clothing,3,1727.23,0.1,4663.52,1324.25,Cash,Offline
+ORD10653,2025-09-16,Priya Iyer,Pune,Diya,Jeans,Clothing,5,1818.23,0.05,8636.59,1100.22,Debit Card,Offline
+ORD10654,2025-05-08,Kavya Kumar,Delhi,Ishaan,Smartphone,Electronics,3,20574.83,0.1,55552.04,8413.86,Credit Card,Offline
+ORD10655,2025-12-04,Nikhil Iyer,Chennai,Rohan,Smartphone,Electronics,7,21400.93,0.0,149806.51,50122.59,Cash,Offline
+ORD10656,2025-11-17,Sana Gupta,Kolkata,Ishaan,Laptop,Electronics,4,51128.37,0.0,204513.48,51062.8,UPI,Online
+ORD10657,2025-07-18,Kabir Singh,Bengaluru,Ananya,Wallet,Accessories,5,963.12,0.15,4093.26,812.34,Cash,Offline
+ORD10658,2025-07-27,Kabir Rao,Delhi,Kabir,Wallet,Accessories,2,863.03,0.05,1639.76,361.46,Credit Card,Offline
+ORD10659,2025-03-07,Priya Singh,Mumbai,Ananya,Monitor,Electronics,4,12320.65,0.2,39426.08,10740.94,Debit Card,Online
+ORD10660,2025-11-29,Ananya Singh,Delhi,Meera,Backpack,Accessories,4,1413.46,0.1,5088.46,1857.47,Credit Card,Offline
+ORD10661,2025-11-15,Meera Reddy,Mumbai,Aarav,Smartphone,Electronics,5,21062.33,0.1,94780.49,20562.37,Net Banking,Offline
+ORD10662,2025-06-11,Nikhil Sharma,Jaipur,Rohan,Headphones,Electronics,5,2405.89,0.1,10826.5,2384.14,Credit Card,Offline
+ORD10663,2025-12-22,Kabir Reddy,Hyderabad,Kabir,T-Shirt,Clothing,1,576.44,0.05,547.62,182.5,UPI,Online
+ORD10664,2025-09-17,Diya Iyer,Pune,Kabir,Headphones,Electronics,1,2274.05,0.1,2046.65,569.43,UPI,Online
+ORD10665,2025-04-13,Ishaan Nair,Jaipur,Diya,Shoes,Clothing,2,2641.81,0.0,5283.62,1410.74,Debit Card,Offline
+ORD10666,2025-04-16,Ishaan Reddy,Kolkata,Sana,Bookshelf,Furniture,3,4514.8,0.2,10835.52,1865.21,Cash,Online
+ORD10667,2025-12-13,Rohan Singh,Jaipur,Ishaan,Smartphone,Electronics,4,20372.2,0.0,81488.8,16218.66,Cash,Offline
+ORD10668,2025-11-14,Priya Nair,Delhi,Diya,Shoes,Clothing,5,2528.08,0.1,11376.36,2797.09,Net Banking,Offline
+ORD10669,2025-09-30,Priya Gupta,Mumbai,Kabir,Jeans,Clothing,3,1932.33,0.05,5507.14,1844.56,UPI,Offline
+ORD10670,2025-10-08,Meera Singh,Delhi,Kabir,Laptop,Electronics,7,59312.43,0.1,373668.31,131737.88,UPI,Offline
+ORD10671,2025-05-07,Kavya Sharma,Hyderabad,Kabir,Laptop,Electronics,1,59407.5,0.15,50496.38,18483.39,UPI,Offline
+ORD10672,2025-06-01,Priya Das,Delhi,Kabir,Table,Furniture,1,7781.56,0.15,6614.33,2414.35,Net Banking,Offline
+ORD10673,2025-03-23,Pooja Reddy,Hyderabad,Ananya,Sunglasses,Accessories,5,1012.91,0.0,5064.55,836.54,UPI,Offline
+ORD10674,2025-01-26,Vikram Das,Jaipur,Ishaan,Monitor,Electronics,3,12933.16,0.15,32979.56,4973.11,Debit Card,Offline
+ORD10675,2025-10-01,Ishaan Rao,Jaipur,Ananya,Laptop,Electronics,2,59250.4,0.1,106650.72,15691.01,Cash,Offline
+ORD10676,2025-05-19,Rohan Gupta,Bengaluru,Sana,Wallet,Accessories,2,939.52,0.1,1691.14,296.26,Debit Card,Online
+ORD10677,2025-10-04,Kabir Patel,Kolkata,Ishaan,Monitor,Electronics,7,13124.76,0.2,73498.66,27226.27,Cash,Online
+ORD10678,2025-02-22,Rahul Sharma,Chennai,Ananya,T-Shirt,Clothing,2,599.19,0.0,1198.38,438.82,Credit Card,Offline
+ORD10679,2025-08-23,Sana Gupta,Pune,Kabir,Sunglasses,Accessories,4,1080.92,0.05,4107.5,902.66,Net Banking,Online
+ORD10680,2025-07-12,Rahul Singh,Bengaluru,Sana,Monitor,Electronics,7,11336.27,0.0,79353.89,15550.62,Net Banking,Online
+ORD10681,2025-02-02,Sneha Gupta,Jaipur,Ananya,Sunglasses,Accessories,7,1092.3,0.15,6499.18,2058.11,Net Banking,Offline
+ORD10682,2025-10-27,Nikhil Iyer,Hyderabad,Sana,Table,Furniture,6,7474.61,0.0,44847.66,15710.68,Cash,Offline
+ORD10683,2025-09-08,Vikram Iyer,Delhi,Rohan,Wallet,Accessories,5,881.31,0.05,4186.22,932.01,Debit Card,Online
+ORD10684,2025-10-31,Vikram Sharma,Pune,Sana,Jacket,Clothing,6,2920.03,0.15,14892.15,3669.76,Debit Card,Offline
+ORD10685,2025-04-25,Kabir Singh,Pune,Ishaan,Bookshelf,Furniture,6,4608.24,0.0,27649.44,7985.41,Net Banking,Online
+ORD10686,2025-05-14,Sana Singh,Delhi,Kabir,Headphones,Electronics,4,2329.21,0.1,8385.16,2645.31,Credit Card,Offline
+ORD10687,2025-11-28,Kavya Gupta,Delhi,Ananya,Monitor,Electronics,3,12368.07,0.1,33393.79,11852.71,Debit Card,Online
+ORD10688,2025-05-02,Diya Gupta,Pune,Ananya,Office Chair,Furniture,7,6201.96,0.1,39072.35,10151.32,Net Banking,Online
+ORD10689,2025-12-17,Rohan Rao,Hyderabad,Rohan,Monitor,Electronics,6,13187.67,0.15,67257.12,25143.31,Net Banking,Offline
+ORD10690,2025-07-22,Rohan Das,Pune,Sana,Bookshelf,Furniture,4,4562.35,0.1,16424.46,6110.34,Net Banking,Offline
+ORD10691,2025-08-10,Rahul Singh,Bengaluru,Rohan,Desk,Furniture,6,9387.98,0.0,56327.88,18546.66,UPI,Online
+ORD10692,2025-06-24,Pooja Patel,Chennai,Ishaan,Laptop,Electronics,1,56181.24,0.0,56181.24,10941.35,Credit Card,Online
+ORD10693,2025-06-24,Ishaan Iyer,Kolkata,Ananya,Jacket,Clothing,7,3195.2,0.0,22366.4,6983.95,UPI,Online
+ORD10694,2025-07-08,Rohan Reddy,Chennai,Kabir,Shoes,Clothing,3,2780.62,0.0,8341.86,1484.35,Debit Card,Offline
+ORD10695,2025-10-28,Ananya Patel,Jaipur,Rohan,Laptop,Electronics,6,49800.46,0.0,298802.76,51563.08,Cash,Online
+ORD10696,2025-02-18,Arjun Patel,Pune,Ishaan,Headphones,Electronics,6,2730.59,0.0,16383.54,3972.31,Debit Card,Offline
+ORD10697,2025-09-14,Aarav Reddy,Pune,Kabir,Shoes,Clothing,6,2791.78,0.05,15913.15,4119.99,Credit Card,Online
+ORD10698,2025-10-27,Diya Nair,Pune,Diya,Headphones,Electronics,4,2658.64,0.15,9039.38,3327.0,Net Banking,Online
+ORD10699,2025-08-21,Rahul Nair,Kolkata,Diya,Laptop,Electronics,2,55579.27,0.0,111158.54,30859.77,Cash,Offline
+ORD10700,2025-10-25,Arjun Das,Delhi,Ishaan,Headphones,Electronics,3,2268.64,0.05,6465.62,2361.02,Cash,Offline
+ORD10701,2025-03-18,Rahul Gupta,Delhi,Aarav,Office Chair,Furniture,4,6445.35,0.0,25781.4,6913.05,UPI,Online
+ORD10702,2025-01-06,Pooja Das,Chennai,Diya,Headphones,Electronics,7,2327.8,0.05,15479.87,4633.06,UPI,Offline
+ORD10703,2025-09-27,Arjun Rao,Jaipur,Diya,Smartphone,Electronics,5,23316.55,0.05,110753.61,40738.58,Net Banking,Offline
+ORD10704,2025-05-06,Ishaan Singh,Bengaluru,Kabir,T-Shirt,Clothing,3,559.23,0.1,1509.92,377.14,Cash,Online
+ORD10705,2025-12-15,Ananya Das,Hyderabad,Meera,Jacket,Clothing,3,2907.34,0.05,8285.92,1101.95,Cash,Offline
+ORD10706,2025-07-28,Diya Gupta,Bengaluru,Kabir,Sunglasses,Accessories,7,1072.78,0.1,6758.51,1134.47,Debit Card,Online
+ORD10707,2025-08-14,Rahul Nair,Kolkata,Meera,Headphones,Electronics,4,2328.21,0.0,9312.84,2331.44,Cash,Online
+ORD10708,2025-09-14,Sneha Sharma,Jaipur,Diya,Shoes,Clothing,7,2345.27,0.1,14775.2,5151.74,Debit Card,Offline
+ORD10709,2025-08-23,Nikhil Reddy,Kolkata,Aarav,Jacket,Clothing,7,3506.54,0.15,20863.91,7207.21,Net Banking,Offline
+ORD10710,2025-12-04,Rohan Reddy,Bengaluru,Aarav,Laptop,Electronics,4,51412.09,0.05,195365.94,51077.24,Net Banking,Offline
+ORD10711,2025-05-28,Ananya Iyer,Hyderabad,Kabir,Watch,Accessories,7,3349.19,0.0,23444.33,6312.96,Cash,Offline
+ORD10712,2025-05-22,Kabir Singh,Pune,Meera,Table,Furniture,4,7045.56,0.0,28182.24,8758.98,UPI,Offline
+ORD10713,2025-08-29,Priya Patel,Kolkata,Aarav,Sunglasses,Accessories,2,996.09,0.0,1992.18,687.53,Net Banking,Offline
+ORD10714,2025-02-26,Rohan Rao,Kolkata,Diya,Bookshelf,Furniture,2,4705.36,0.05,8940.18,1374.94,UPI,Online
+ORD10715,2025-02-07,Vikram Reddy,Delhi,Sana,Smartphone,Electronics,7,20021.52,0.0,140150.64,46589.28,Cash,Offline
+ORD10716,2025-11-09,Rahul Sharma,Jaipur,Aarav,Smartphone,Electronics,1,20644.33,0.0,20644.33,4770.84,Cash,Offline
+ORD10717,2025-01-19,Diya Sharma,Delhi,Diya,Office Chair,Furniture,2,6303.21,0.1,11345.78,4115.66,Cash,Online
+ORD10718,2025-01-24,Arjun Singh,Pune,Diya,Table,Furniture,4,7254.05,0.1,26114.58,8975.67,Debit Card,Offline
+ORD10719,2025-01-16,Sana Nair,Delhi,Rohan,Jacket,Clothing,4,3498.72,0.2,11195.9,3878.2,UPI,Offline
+ORD10720,2025-12-14,Rahul Reddy,Delhi,Kabir,Smartphone,Electronics,2,21610.98,0.15,36738.67,10266.86,Debit Card,Online
+ORD10721,2025-04-01,Sana Singh,Chennai,Ananya,Headphones,Electronics,3,2593.45,0.05,7391.33,2681.27,UPI,Offline
+ORD10722,2025-04-15,Rohan Kumar,Kolkata,Diya,Headphones,Electronics,1,2570.59,0.1,2313.53,720.67,Credit Card,Offline
+ORD10723,2025-10-13,Diya Rao,Pune,Ishaan,Monitor,Electronics,2,11868.08,0.0,23736.16,8052.63,Cash,Offline
+ORD10724,2025-04-30,Rohan Iyer,Chennai,Ishaan,Jacket,Clothing,6,3467.79,0.1,18726.07,3197.96,Net Banking,Online
+ORD10725,2025-04-21,Nikhil Reddy,Pune,Aarav,Office Chair,Furniture,1,6436.66,0.0,6436.66,2439.33,Debit Card,Offline
+ORD10726,2025-11-22,Pooja Kumar,Hyderabad,Sana,Jeans,Clothing,2,1854.86,0.1,3338.75,869.23,Cash,Offline
+ORD10727,2025-07-12,Sneha Singh,Bengaluru,Ananya,Bookshelf,Furniture,3,4730.99,0.05,13483.32,1650.86,Credit Card,Offline
+ORD10728,2025-07-12,Diya Iyer,Hyderabad,Sana,Smartphone,Electronics,7,23370.08,0.1,147231.5,48352.38,UPI,Online
+ORD10729,2025-07-15,Ananya Iyer,Hyderabad,Aarav,Shoes,Clothing,5,2776.69,0.0,13883.45,4572.4,Debit Card,Online
+ORD10730,2025-06-17,Rohan Singh,Mumbai,Diya,Monitor,Electronics,7,13175.45,0.1,83005.34,20787.51,Credit Card,Online
+ORD10731,2025-07-09,Aarav Rao,Pune,Ishaan,Jeans,Clothing,3,1724.37,0.0,5173.11,827.84,Credit Card,Offline
+ORD10732,2025-02-26,Arjun Rao,Mumbai,Meera,Headphones,Electronics,2,2516.69,0.1,4530.04,1491.16,Net Banking,Online
+ORD10733,2025-02-26,Rohan Patel,Mumbai,Meera,T-Shirt,Clothing,2,601.17,0.0,1202.34,305.1,Debit Card,Online
+ORD10734,2025-10-26,Priya Rao,Kolkata,Sana,Table,Furniture,7,6804.94,0.05,45252.85,16312.6,UPI,Offline
+ORD10735,2025-02-22,Ishaan Singh,Hyderabad,Ishaan,Shoes,Clothing,5,2432.18,0.0,12160.9,2117.96,Net Banking,Offline
+ORD10736,2025-05-19,Sana Kumar,Bengaluru,Ananya,Shoes,Clothing,2,2773.28,0.0,5546.56,1488.46,Debit Card,Offline
+ORD10737,2025-06-14,Ishaan Das,Hyderabad,Meera,Shoes,Clothing,1,2590.74,0.0,2590.74,388.41,Cash,Offline
+ORD10738,2025-01-28,Kavya Rao,Hyderabad,Diya,Jeans,Clothing,2,1908.39,0.0,3816.78,1422.52,Cash,Offline
+ORD10739,2025-03-11,Sneha Rao,Hyderabad,Meera,Laptop,Electronics,1,57498.63,0.0,57498.63,12036.28,Cash,Offline
+ORD10740,2025-02-01,Meera Nair,Bengaluru,Ishaan,Desk,Furniture,4,9609.53,0.1,34594.31,8606.62,Credit Card,Offline
+ORD10741,2025-02-11,Vikram Kumar,Kolkata,Ananya,Shoes,Clothing,7,2812.06,0.2,15747.54,5444.93,Cash,Offline
+ORD10742,2025-03-16,Sana Iyer,Kolkata,Aarav,Watch,Accessories,6,3499.7,0.1,18898.38,6386.22,UPI,Offline
+ORD10743,2025-01-16,Pooja Gupta,Chennai,Diya,Backpack,Accessories,3,1458.64,0.0,4375.92,700.38,Cash,Online
+ORD10744,2025-09-15,Meera Kumar,Pune,Kabir,Bookshelf,Furniture,3,4789.19,0.1,12930.81,4137.42,Credit Card,Online
+ORD10745,2025-01-25,Meera Rao,Mumbai,Aarav,Jeans,Clothing,2,1924.75,0.1,3464.55,953.47,Net Banking,Online
+ORD10746,2025-09-30,Ananya Reddy,Delhi,Sana,Bookshelf,Furniture,6,4683.89,0.05,26698.17,7806.37,Debit Card,Offline
+ORD10747,2025-12-19,Pooja Rao,Pune,Rohan,Backpack,Accessories,7,1386.5,0.05,9220.23,1974.42,Debit Card,Offline
+ORD10748,2025-12-02,Nikhil Rao,Bengaluru,Ishaan,Jacket,Clothing,5,3368.46,0.05,16000.18,4941.85,Debit Card,Offline
+ORD10749,2025-06-07,Ishaan Nair,Kolkata,Ananya,Table,Furniture,4,6981.4,0.1,25133.04,6152.23,Credit Card,Offline
+ORD10750,2025-07-21,Rohan Nair,Bengaluru,Sana,Smartphone,Electronics,3,22889.04,0.15,58367.05,21396.31,Net Banking,Online
+ORD10751,2025-07-07,Sneha Reddy,Kolkata,Ishaan,Smartphone,Electronics,3,23653.19,0.05,67411.59,17504.53,Cash,Online
+ORD10752,2025-11-17,Kabir Patel,Mumbai,Diya,Monitor,Electronics,2,11461.73,0.0,22923.46,2892.4,Debit Card,Offline
+ORD10753,2025-06-19,Ishaan Sharma,Delhi,Rohan,Laptop,Electronics,1,56112.33,0.15,47695.48,8287.97,Net Banking,Offline
+ORD10754,2025-01-01,Rahul Nair,Hyderabad,Diya,Laptop,Electronics,1,55270.98,0.0,55270.98,10595.28,Debit Card,Offline
+ORD10755,2025-07-09,Arjun Nair,Chennai,Aarav,Smartphone,Electronics,1,23137.64,0.05,21980.76,2941.8,Debit Card,Online
+ORD10756,2025-09-10,Kabir Iyer,Bengaluru,Aarav,Backpack,Accessories,5,1355.55,0.1,6099.98,1256.2,Net Banking,Online
+ORD10757,2025-08-05,Ananya Kumar,Hyderabad,Rohan,Laptop,Electronics,3,54633.77,0.0,163901.31,44761.48,Net Banking,Offline
+ORD10758,2025-07-05,Sneha Rao,Pune,Ananya,Bookshelf,Furniture,1,4621.63,0.15,3928.39,905.48,Cash,Offline
+ORD10759,2025-01-04,Rahul Kumar,Kolkata,Aarav,Shoes,Clothing,2,2419.62,0.1,4355.32,1124.34,Credit Card,Online
+ORD10760,2025-04-10,Diya Iyer,Kolkata,Rohan,Desk,Furniture,4,9301.13,0.1,33484.07,8614.44,UPI,Offline
+ORD10761,2025-05-29,Kavya Kumar,Chennai,Kabir,Laptop,Electronics,6,57366.36,0.05,326988.25,76988.58,Cash,Offline
+ORD10762,2025-05-27,Priya Reddy,Hyderabad,Aarav,Sunglasses,Accessories,6,1123.59,0.2,5393.23,1252.34,Net Banking,Offline
+ORD10763,2025-12-28,Kavya Iyer,Pune,Aarav,Desk,Furniture,2,8725.81,0.15,14833.88,3842.5,Net Banking,Offline
+ORD10764,2025-08-29,Rahul Das,Bengaluru,Kabir,Monitor,Electronics,1,10849.3,0.2,8679.44,2709.19,Debit Card,Online
+ORD10765,2025-03-27,Priya Das,Jaipur,Aarav,Backpack,Accessories,1,1383.75,0.05,1314.56,371.67,Credit Card,Online
+ORD10766,2025-10-10,Rahul Singh,Jaipur,Rohan,Wallet,Accessories,7,817.33,0.2,4577.05,1683.77,Cash,Offline
+ORD10767,2025-08-21,Sneha Nair,Pune,Kabir,Monitor,Electronics,2,12605.06,0.0,25210.12,6502.81,Credit Card,Online
+ORD10768,2025-06-13,Ishaan Nair,Chennai,Ishaan,Watch,Accessories,2,3181.12,0.0,6362.24,1851.2,Credit Card,Online
+ORD10769,2025-10-08,Aarav Singh,Mumbai,Rohan,Office Chair,Furniture,1,6206.29,0.2,4965.03,977.09,UPI,Online
+ORD10770,2025-07-04,Ishaan Nair,Pune,Rohan,T-Shirt,Clothing,1,629.14,0.15,534.77,168.91,Cash,Online
+ORD10771,2025-04-18,Kavya Kumar,Chennai,Aarav,Sunglasses,Accessories,1,1113.09,0.1,1001.78,307.75,Net Banking,Offline
+ORD10772,2025-05-20,Rahul Patel,Chennai,Meera,Laptop,Electronics,1,58894.61,0.0,58894.61,8974.72,Debit Card,Online
+ORD10773,2025-10-06,Arjun Das,Delhi,Kabir,Headphones,Electronics,7,2469.09,0.1,15555.27,3584.41,Net Banking,Online
+ORD10774,2025-08-24,Meera Rao,Jaipur,Kabir,Bookshelf,Furniture,7,4902.14,0.05,32599.23,7092.33,Debit Card,Offline
+ORD10775,2025-05-06,Ananya Iyer,Bengaluru,Rohan,Watch,Accessories,6,3571.23,0.1,19284.64,6435.43,UPI,Online
+ORD10776,2025-07-07,Rohan Gupta,Jaipur,Ananya,Sunglasses,Accessories,3,1045.91,0.1,2823.96,753.86,Cash,Online
+ORD10777,2025-11-05,Diya Nair,Bengaluru,Meera,Monitor,Electronics,2,11024.03,0.05,20945.66,7864.46,UPI,Offline
+ORD10778,2025-11-13,Ananya Iyer,Mumbai,Ishaan,Headphones,Electronics,5,2360.56,0.0,11802.8,4454.05,Debit Card,Offline
+ORD10779,2025-12-10,Meera Sharma,Bengaluru,Rohan,Laptop,Electronics,7,50879.23,0.05,338346.88,53652.05,Net Banking,Online
+ORD10780,2025-06-06,Arjun Singh,Bengaluru,Diya,Smartphone,Electronics,1,19855.15,0.2,15884.12,3385.36,Credit Card,Offline
+ORD10781,2025-06-14,Rohan Rao,Hyderabad,Ananya,Jacket,Clothing,1,3443.74,0.1,3099.37,539.16,Cash,Online
+ORD10782,2025-01-09,Sneha Das,Hyderabad,Aarav,Table,Furniture,5,7658.29,0.0,38291.45,11175.42,UPI,Online
+ORD10783,2025-08-18,Rahul Singh,Delhi,Ishaan,Monitor,Electronics,7,11547.32,0.1,72748.12,8933.38,Debit Card,Offline
+ORD10784,2025-12-16,Sneha Gupta,Bengaluru,Diya,Jeans,Clothing,6,1903.7,0.05,10851.09,3185.49,Net Banking,Offline
+ORD10785,2025-11-20,Kavya Sharma,Bengaluru,Diya,Headphones,Electronics,6,2653.11,0.05,15122.73,4990.59,Credit Card,Offline
+ORD10786,2025-09-07,Rahul Sharma,Hyderabad,Meera,Bookshelf,Furniture,5,4451.71,0.05,21145.62,3132.88,Debit Card,Offline
+ORD10787,2025-01-10,Pooja Gupta,Jaipur,Ishaan,Watch,Accessories,5,3727.14,0.0,18635.7,5372.1,Debit Card,Online
+ORD10788,2025-01-22,Aarav Patel,Pune,Ishaan,Desk,Furniture,6,9706.28,0.15,49502.03,12938.58,Debit Card,Online
+ORD10789,2025-01-22,Diya Kumar,Mumbai,Ananya,Jacket,Clothing,4,3029.83,0.1,10907.39,1367.79,Debit Card,Online
+ORD10790,2025-08-10,Nikhil Kumar,Hyderabad,Sana,Office Chair,Furniture,5,6054.55,0.0,30272.75,4763.4,UPI,Offline
+ORD10791,2025-11-03,Kabir Sharma,Mumbai,Meera,Jacket,Clothing,6,3417.97,0.1,18457.04,4856.81,Debit Card,Online
+ORD10792,2025-05-23,Diya Singh,Pune,Kabir,Office Chair,Furniture,1,5894.94,0.05,5600.19,1033.26,Debit Card,Offline
+ORD10793,2025-12-01,Priya Patel,Kolkata,Meera,Backpack,Accessories,6,1287.52,0.2,6180.1,2324.74,Credit Card,Online
+ORD10794,2025-01-23,Sana Das,Hyderabad,Rohan,Bookshelf,Furniture,3,4328.12,0.0,12984.36,4601.83,Cash,Online
+ORD10795,2025-06-25,Ananya Gupta,Hyderabad,Ishaan,T-Shirt,Clothing,1,572.52,0.15,486.64,69.79,Cash,Online
+ORD10796,2025-03-30,Pooja Das,Pune,Ishaan,Table,Furniture,7,6543.32,0.1,41222.92,5912.77,Net Banking,Offline
+ORD10797,2025-02-02,Priya Gupta,Mumbai,Ananya,Jeans,Clothing,4,1915.11,0.05,7277.42,2106.0,Net Banking,Online
+ORD10798,2025-05-25,Rohan Kumar,Hyderabad,Meera,Bookshelf,Furniture,6,4846.02,0.05,27622.31,5304.71,Debit Card,Offline
+ORD10799,2025-09-18,Vikram Patel,Kolkata,Ishaan,Headphones,Electronics,5,2502.49,0.05,11886.83,2294.09,Credit Card,Offline
+ORD10800,2025-08-01,Pooja Reddy,Hyderabad,Rohan,Jeans,Clothing,5,1847.45,0.1,8313.52,1488.95,Net Banking,Online
+ORD10801,2025-04-11,Vikram Iyer,Delhi,Aarav,Desk,Furniture,5,8987.53,0.05,42690.77,6399.68,Net Banking,Offline
+ORD10802,2025-03-03,Sneha Singh,Mumbai,Diya,Jeans,Clothing,6,1722.89,0.05,9820.47,3461.58,Cash,Offline
+ORD10803,2025-04-28,Ananya Rao,Hyderabad,Kabir,Laptop,Electronics,1,60159.95,0.1,54143.96,7391.88,Debit Card,Online
+ORD10804,2025-11-11,Priya Das,Hyderabad,Ishaan,Headphones,Electronics,5,2559.99,0.1,11519.95,2898.19,Cash,Offline
+ORD10805,2025-11-22,Nikhil Iyer,Pune,Rohan,Table,Furniture,2,6560.52,0.1,11808.94,1468.1,Net Banking,Online
+ORD10806,2025-08-08,Priya Patel,Mumbai,Ananya,Bookshelf,Furniture,2,4396.58,0.0,8793.16,2386.81,Credit Card,Offline
+ORD10807,2025-10-18,Meera Reddy,Bengaluru,Rohan,Bookshelf,Furniture,5,4711.46,0.0,23557.3,6888.13,Credit Card,Online
+ORD10808,2025-11-27,Rohan Kumar,Bengaluru,Rohan,Laptop,Electronics,6,50437.44,0.05,287493.41,69746.77,Cash,Online
+ORD10809,2025-02-15,Sana Reddy,Chennai,Meera,Jacket,Clothing,4,3315.82,0.1,11936.95,3176.96,Debit Card,Offline
+ORD10810,2025-09-05,Ananya Kumar,Hyderabad,Kabir,Office Chair,Furniture,6,5991.33,0.0,35947.98,7564.66,Cash,Offline
+ORD10811,2025-04-12,Priya Rao,Bengaluru,Ananya,Sunglasses,Accessories,3,1048.15,0.1,2830.01,613.18,UPI,Offline
+ORD10812,2025-02-15,Arjun Nair,Mumbai,Ishaan,Laptop,Electronics,1,59689.12,0.0,59689.12,13341.53,Cash,Offline
+ORD10813,2025-10-31,Vikram Gupta,Jaipur,Sana,Shoes,Clothing,3,2588.38,0.15,6600.37,1229.04,Credit Card,Online
+ORD10814,2025-09-01,Nikhil Kumar,Hyderabad,Sana,Jacket,Clothing,5,3353.52,0.1,15090.84,2259.19,UPI,Online
+ORD10815,2025-07-20,Sana Patel,Chennai,Ishaan,Jacket,Clothing,6,3386.24,0.05,19301.57,4781.63,Credit Card,Offline
+ORD10816,2025-12-22,Rohan Das,Pune,Sana,Monitor,Electronics,1,11379.55,0.1,10241.59,2363.61,UPI,Offline
+ORD10817,2025-12-09,Ananya Singh,Delhi,Ishaan,Sunglasses,Accessories,4,1004.93,0.05,3818.73,747.95,Debit Card,Offline
+ORD10818,2025-09-22,Pooja Singh,Pune,Ananya,Jeans,Clothing,6,1877.15,0.1,10136.61,1505.36,Credit Card,Online
+ORD10819,2025-02-21,Sana Patel,Jaipur,Ishaan,Jeans,Clothing,6,1791.8,0.05,10213.26,2420.44,Credit Card,Online
+ORD10820,2025-05-25,Kavya Reddy,Delhi,Rohan,T-Shirt,Clothing,4,551.51,0.1,1985.44,476.82,Net Banking,Offline
+ORD10821,2025-10-28,Aarav Iyer,Kolkata,Kabir,Shoes,Clothing,3,2469.35,0.2,5926.44,1387.28,UPI,Offline
+ORD10822,2025-12-20,Pooja Kumar,Jaipur,Sana,Shoes,Clothing,5,2842.1,0.05,13499.97,2439.76,UPI,Offline
+ORD10823,2025-10-06,Nikhil Patel,Delhi,Kabir,Laptop,Electronics,1,50135.4,0.0,50135.4,15692.9,Cash,Online
+ORD10824,2025-05-23,Diya Nair,Delhi,Rohan,Shoes,Clothing,4,2789.21,0.1,10041.16,1875.49,UPI,Offline
+ORD10825,2025-07-29,Arjun Singh,Hyderabad,Ananya,Wallet,Accessories,4,956.08,0.0,3824.32,1451.96,Net Banking,Offline
+ORD10826,2025-03-30,Arjun Sharma,Hyderabad,Rohan,T-Shirt,Clothing,6,656.11,0.05,3739.83,1394.61,Debit Card,Offline
+ORD10827,2025-04-10,Priya Sharma,Bengaluru,Sana,Sunglasses,Accessories,3,1096.19,0.0,3288.57,803.18,Cash,Offline
+ORD10828,2025-03-25,Arjun Das,Chennai,Aarav,Monitor,Electronics,5,11303.81,0.0,56519.05,19036.39,Net Banking,Offline
+ORD10829,2025-06-16,Meera Sharma,Jaipur,Ananya,Backpack,Accessories,7,1444.85,0.0,10113.95,3619.0,Net Banking,Online
+ORD10830,2025-07-06,Arjun Kumar,Jaipur,Meera,Desk,Furniture,3,8625.04,0.2,20700.1,6675.42,UPI,Online
+ORD10831,2025-06-11,Ishaan Gupta,Hyderabad,Aarav,Desk,Furniture,6,8352.65,0.1,45104.31,12370.96,Credit Card,Online
+ORD10832,2025-10-23,Aarav Iyer,Hyderabad,Sana,Office Chair,Furniture,1,6785.59,0.2,5428.47,1460.13,Cash,Online
+ORD10833,2025-06-15,Pooja Kumar,Hyderabad,Ishaan,Smartphone,Electronics,4,23305.29,0.05,88560.1,28408.95,Net Banking,Offline
+ORD10834,2025-10-18,Ishaan Iyer,Chennai,Ishaan,Shoes,Clothing,3,2448.25,0.1,6610.28,1211.3,UPI,Online
+ORD10835,2025-11-29,Rahul Sharma,Bengaluru,Rohan,Desk,Furniture,4,9132.81,0.15,31051.55,5590.87,Debit Card,Online
+ORD10836,2025-01-04,Kavya Sharma,Kolkata,Ishaan,Smartphone,Electronics,6,21293.63,0.05,121373.69,28074.39,Credit Card,Online
+ORD10837,2025-07-25,Priya Iyer,Pune,Aarav,Shoes,Clothing,4,2515.49,0.0,10061.96,1317.52,Debit Card,Offline
+ORD10838,2025-05-20,Vikram Kumar,Pune,Aarav,Sunglasses,Accessories,5,1141.81,0.0,5709.05,1201.86,Credit Card,Offline
+ORD10839,2025-11-05,Kavya Rao,Bengaluru,Ananya,Backpack,Accessories,3,1539.37,0.05,4387.2,1143.75,Debit Card,Online
+ORD10840,2025-06-04,Ananya Patel,Bengaluru,Sana,Headphones,Electronics,7,2404.7,0.1,15149.61,5221.28,Net Banking,Online
+ORD10841,2025-07-25,Sneha Reddy,Bengaluru,Ishaan,Desk,Furniture,5,9477.84,0.0,47389.2,7510.29,Cash,Online
+ORD10842,2025-07-23,Nikhil Gupta,Chennai,Sana,Jacket,Clothing,2,3350.21,0.2,5360.34,1230.61,Credit Card,Offline
+ORD10843,2025-03-05,Priya Rao,Kolkata,Aarav,Watch,Accessories,2,3265.82,0.1,5878.48,1547.12,Net Banking,Online
+ORD10844,2025-03-13,Rohan Singh,Chennai,Sana,Jeans,Clothing,5,1812.44,0.0,9062.2,2256.71,UPI,Offline
+ORD10845,2025-08-03,Sana Rao,Bengaluru,Kabir,Office Chair,Furniture,1,6000.13,0.2,4800.1,672.94,Debit Card,Online
+ORD10846,2025-01-25,Rohan Reddy,Delhi,Sana,Bookshelf,Furniture,2,4706.68,0.05,8942.69,2642.73,Credit Card,Offline
+ORD10847,2025-08-13,Ishaan Rao,Jaipur,Ishaan,Headphones,Electronics,4,2496.35,0.15,8487.59,1115.64,Cash,Offline
+ORD10848,2025-05-06,Pooja Rao,Delhi,Rohan,Bookshelf,Furniture,3,4325.41,0.2,10380.98,2307.78,UPI,Online
+ORD10849,2025-12-24,Priya Singh,Kolkata,Kabir,Smartphone,Electronics,5,22062.75,0.15,93766.69,19571.63,UPI,Offline
+ORD10850,2025-04-11,Ishaan Singh,Kolkata,Diya,Jacket,Clothing,7,3005.22,0.0,21036.54,6910.15,Debit Card,Offline
+ORD10851,2025-12-17,Rohan Sharma,Chennai,Kabir,Headphones,Electronics,1,2409.65,0.0,2409.65,296.26,UPI,Offline
+ORD10852,2025-10-13,Sana Gupta,Jaipur,Rohan,Jeans,Clothing,5,1751.25,0.1,7880.62,2006.91,UPI,Online
+ORD10853,2025-01-03,Meera Gupta,Kolkata,Ananya,Jacket,Clothing,6,3177.88,0.2,15253.82,2309.96,Cash,Offline
+ORD10854,2025-11-08,Sana Rao,Mumbai,Ananya,Bookshelf,Furniture,3,4906.44,0.1,13247.39,4865.72,Net Banking,Offline
+ORD10855,2025-10-04,Arjun Reddy,Hyderabad,Ananya,Monitor,Electronics,7,12784.0,0.1,80539.2,30135.72,Credit Card,Online
+ORD10856,2025-05-11,Nikhil Patel,Kolkata,Sana,Wallet,Accessories,5,964.8,0.2,3859.2,1445.38,Credit Card,Offline
+ORD10857,2025-01-19,Diya Iyer,Chennai,Kabir,Desk,Furniture,5,9201.89,0.1,41408.5,7998.0,UPI,Online
+ORD10858,2025-10-19,Ishaan Kumar,Chennai,Ishaan,Sunglasses,Accessories,3,1015.68,0.1,2742.34,908.59,UPI,Offline
+ORD10859,2025-08-14,Nikhil Kumar,Pune,Diya,Headphones,Electronics,5,2741.95,0.1,12338.77,4434.55,Debit Card,Offline
+ORD10860,2025-06-24,Vikram Iyer,Kolkata,Diya,Wallet,Accessories,7,905.64,0.05,6022.51,2174.89,UPI,Online
+ORD10861,2025-08-02,Ishaan Gupta,Kolkata,Aarav,Bookshelf,Furniture,2,4706.41,0.1,8471.54,2533.32,Net Banking,Online
+ORD10862,2025-01-18,Kavya Iyer,Delhi,Ishaan,Desk,Furniture,2,8166.33,0.05,15516.03,2143.34,UPI,Offline
+ORD10863,2025-06-07,Sana Patel,Pune,Rohan,Office Chair,Furniture,2,6404.26,0.0,12808.52,1917.87,Credit Card,Offline
+ORD10864,2025-06-28,Ananya Patel,Pune,Ananya,Shoes,Clothing,7,2408.71,0.2,13488.78,3208.0,Credit Card,Online
+ORD10865,2025-04-27,Ishaan Sharma,Hyderabad,Rohan,Headphones,Electronics,4,2419.91,0.05,9195.66,2862.4,UPI,Offline
+ORD10866,2025-06-28,Aarav Patel,Bengaluru,Sana,Shoes,Clothing,1,2539.85,0.1,2285.86,784.67,Debit Card,Online
+ORD10867,2025-12-15,Ishaan Gupta,Kolkata,Meera,Jacket,Clothing,7,3406.96,0.0,23848.72,8495.34,Net Banking,Offline
+ORD10868,2025-11-03,Rahul Reddy,Hyderabad,Aarav,Monitor,Electronics,1,12086.97,0.15,10273.92,2439.29,Net Banking,Offline
+ORD10869,2025-03-17,Diya Singh,Hyderabad,Diya,Desk,Furniture,3,8741.35,0.05,24912.85,3345.82,Cash,Online
+ORD10870,2025-01-13,Ishaan Patel,Chennai,Sana,Headphones,Electronics,4,2362.12,0.05,8976.06,3377.73,Net Banking,Offline
+ORD10871,2025-12-08,Arjun Kumar,Bengaluru,Diya,Watch,Accessories,3,3373.59,0.2,8096.62,1457.16,Credit Card,Offline
+ORD10872,2025-01-05,Arjun Patel,Kolkata,Kabir,Bookshelf,Furniture,6,5241.02,0.1,28301.51,6419.32,Credit Card,Offline
+ORD10873,2025-02-12,Nikhil Iyer,Mumbai,Diya,Laptop,Electronics,5,56740.13,0.15,241145.55,78713.84,UPI,Online
+ORD10874,2025-04-14,Sneha Nair,Delhi,Diya,Laptop,Electronics,1,54960.46,0.1,49464.41,16395.04,Credit Card,Offline
+ORD10875,2025-11-18,Aarav Rao,Mumbai,Ananya,Sunglasses,Accessories,6,1132.54,0.1,6115.72,2110.57,UPI,Online
+ORD10876,2025-12-01,Sneha Reddy,Pune,Aarav,Smartphone,Electronics,3,23672.25,0.15,60364.24,11733.27,Cash,Offline
+ORD10877,2025-08-21,Sana Patel,Mumbai,Aarav,Jeans,Clothing,3,1790.17,0.05,5101.98,1620.48,Cash,Offline
+ORD10878,2025-09-24,Arjun Rao,Chennai,Rohan,Table,Furniture,4,7642.08,0.0,30568.32,6425.08,Cash,Online
+ORD10879,2025-12-07,Vikram Patel,Delhi,Ishaan,Wallet,Accessories,7,810.63,0.0,5674.41,1890.43,UPI,Offline
+ORD10880,2025-06-18,Ananya Patel,Bengaluru,Meera,Table,Furniture,6,7037.72,0.1,38003.69,9697.13,Credit Card,Offline
+ORD10881,2025-01-22,Vikram Kumar,Bengaluru,Kabir,Desk,Furniture,7,9090.23,0.15,54086.87,16424.36,UPI,Online
+ORD10882,2025-12-12,Aarav Gupta,Pune,Sana,Laptop,Electronics,2,60499.75,0.15,102849.57,36191.39,Net Banking,Online
+ORD10883,2025-07-28,Meera Kumar,Mumbai,Ananya,Bookshelf,Furniture,5,4343.09,0.1,19543.91,3705.08,Debit Card,Offline
+ORD10884,2025-11-06,Sneha Singh,Bengaluru,Aarav,Wallet,Accessories,5,921.87,0.1,4148.42,925.81,Cash,Offline
+ORD10885,2025-08-16,Aarav Gupta,Hyderabad,Rohan,Shoes,Clothing,4,2792.6,0.1,10053.36,2872.32,Credit Card,Online
+ORD10886,2025-03-11,Sneha Kumar,Jaipur,Diya,Smartphone,Electronics,3,20812.93,0.15,53072.97,9524.75,Cash,Online
+ORD10887,2025-08-13,Arjun Kumar,Kolkata,Aarav,Laptop,Electronics,3,50000.97,0.05,142502.76,18525.55,UPI,Online
+ORD10888,2025-05-20,Nikhil Kumar,Mumbai,Rohan,Watch,Accessories,5,3603.88,0.2,14415.52,3413.53,Credit Card,Online
+ORD10889,2025-08-19,Meera Das,Pune,Ananya,Headphones,Electronics,1,2692.11,0.1,2422.9,732.77,Net Banking,Online
+ORD10890,2025-11-08,Diya Reddy,Hyderabad,Meera,Desk,Furniture,5,9708.08,0.2,38832.32,11796.48,UPI,Online
+ORD10891,2025-02-11,Rahul Reddy,Jaipur,Rohan,Sunglasses,Accessories,1,1129.45,0.2,903.56,113.91,UPI,Online
+ORD10892,2025-12-25,Kavya Kumar,Chennai,Ishaan,Smartphone,Electronics,7,23772.0,0.0,166404.0,62449.01,Cash,Offline
+ORD10893,2025-08-08,Pooja Iyer,Delhi,Ishaan,Monitor,Electronics,6,12130.7,0.05,69144.99,23655.39,Debit Card,Online
+ORD10894,2025-10-27,Rahul Patel,Delhi,Sana,Watch,Accessories,7,3717.83,0.1,23422.33,3493.0,Debit Card,Online
+ORD10895,2025-06-08,Nikhil Sharma,Jaipur,Sana,T-Shirt,Clothing,7,658.14,0.1,4146.28,956.94,Cash,Online
+ORD10896,2025-11-24,Kabir Rao,Bengaluru,Meera,Office Chair,Furniture,6,6848.86,0.1,36983.84,7631.24,Net Banking,Offline
+ORD10897,2025-04-29,Sneha Rao,Hyderabad,Sana,Headphones,Electronics,5,2613.1,0.15,11105.67,3296.49,UPI,Offline
+ORD10898,2025-12-12,Ananya Singh,Delhi,Sana,Smartphone,Electronics,2,23768.34,0.0,47536.68,7702.79,Net Banking,Offline
+ORD10899,2025-07-21,Priya Rao,Bengaluru,Aarav,Jeans,Clothing,1,1620.93,0.05,1539.88,205.11,UPI,Offline
+ORD10900,2025-09-15,Sana Kumar,Jaipur,Ishaan,Table,Furniture,5,7479.7,0.05,35528.57,12911.72,Net Banking,Offline
+ORD10901,2025-03-17,Vikram Patel,Kolkata,Ananya,Shoes,Clothing,2,2614.68,0.0,5229.36,1695.85,Cash,Online
+ORD10902,2025-06-04,Ananya Reddy,Delhi,Meera,Office Chair,Furniture,6,7138.93,0.1,38550.22,5275.5,Cash,Offline
+ORD10903,2025-10-19,Nikhil Das,Mumbai,Ishaan,Desk,Furniture,5,9021.06,0.2,36084.24,12080.76,Debit Card,Online
+ORD10904,2025-12-18,Rahul Das,Delhi,Meera,Headphones,Electronics,4,2705.74,0.2,8658.37,1045.94,Debit Card,Offline
+ORD10905,2025-05-29,Sana Sharma,Hyderabad,Aarav,Headphones,Electronics,6,2498.64,0.1,13492.66,3815.02,Debit Card,Offline
+ORD10906,2025-04-01,Meera Reddy,Chennai,Rohan,Smartphone,Electronics,3,22370.21,0.05,63755.1,10464.41,Net Banking,Online
+ORD10907,2025-03-13,Ishaan Das,Mumbai,Rohan,Table,Furniture,4,7404.91,0.05,28138.66,6965.35,Credit Card,Online
+ORD10908,2025-10-12,Vikram Sharma,Hyderabad,Rohan,Bookshelf,Furniture,3,4728.95,0.0,14186.85,4381.48,Credit Card,Offline
+ORD10909,2025-07-26,Kabir Iyer,Kolkata,Ananya,Jeans,Clothing,4,1690.6,0.15,5748.04,2099.4,Credit Card,Offline
+ORD10910,2025-08-08,Ishaan Kumar,Delhi,Diya,Laptop,Electronics,7,51172.39,0.1,322386.06,85779.81,UPI,Offline
+ORD10911,2025-07-18,Arjun Iyer,Mumbai,Rohan,Bookshelf,Furniture,6,4742.74,0.0,28456.44,7554.29,Net Banking,Offline
+ORD10912,2025-08-01,Priya Gupta,Mumbai,Kabir,Shoes,Clothing,5,2621.55,0.1,11796.98,3600.02,Cash,Online
+ORD10913,2025-07-13,Aarav Patel,Bengaluru,Meera,Wallet,Accessories,6,886.41,0.2,4254.77,1483.58,Debit Card,Offline
+ORD10914,2025-04-03,Kavya Iyer,Hyderabad,Meera,Watch,Accessories,6,3346.85,0.1,18072.99,6849.58,Credit Card,Offline
+ORD10915,2025-04-23,Rahul Gupta,Mumbai,Meera,Jeans,Clothing,1,1653.35,0.0,1653.35,218.77,Credit Card,Online
+ORD10916,2025-09-15,Nikhil Patel,Bengaluru,Meera,Monitor,Electronics,4,12631.98,0.05,48001.52,11939.04,Net Banking,Offline
+ORD10917,2025-01-08,Arjun Gupta,Chennai,Kabir,Shoes,Clothing,6,2621.11,0.0,15726.66,3061.21,Debit Card,Offline
+ORD10918,2025-03-30,Pooja Reddy,Pune,Kabir,Jacket,Clothing,1,3440.64,0.05,3268.61,1011.65,Net Banking,Online
+ORD10919,2025-04-18,Pooja Nair,Hyderabad,Kabir,Office Chair,Furniture,2,6741.92,0.15,11461.26,3343.82,UPI,Offline
+ORD10920,2025-04-02,Sana Das,Bengaluru,Ananya,Jacket,Clothing,5,3234.61,0.05,15364.4,3625.03,Cash,Online
+ORD10921,2025-08-11,Meera Nair,Kolkata,Meera,Jacket,Clothing,5,3083.24,0.05,14645.39,1803.63,UPI,Online
+ORD10922,2025-12-20,Sana Das,Mumbai,Ishaan,Monitor,Electronics,2,12446.37,0.0,24892.74,4972.92,Credit Card,Online
+ORD10923,2025-09-19,Diya Rao,Delhi,Sana,Jeans,Clothing,6,1737.79,0.15,8862.73,2748.38,UPI,Online
+ORD10924,2025-04-15,Rahul Gupta,Chennai,Rohan,Desk,Furniture,7,8486.99,0.1,53468.04,12713.64,Net Banking,Online
+ORD10925,2025-01-18,Sneha Iyer,Delhi,Kabir,Monitor,Electronics,6,11272.49,0.0,67634.94,10901.87,UPI,Offline
+ORD10926,2025-09-30,Kavya Singh,Pune,Sana,Office Chair,Furniture,1,6453.33,0.0,6453.33,2143.09,Net Banking,Online
+ORD10927,2025-01-14,Rahul Sharma,Kolkata,Aarav,Monitor,Electronics,2,11000.4,0.1,19800.72,6887.43,Net Banking,Offline
+ORD10928,2025-01-11,Rahul Kumar,Kolkata,Ishaan,Monitor,Electronics,4,11590.59,0.1,41726.12,15207.15,Credit Card,Online
+ORD10929,2025-09-12,Ishaan Nair,Mumbai,Kabir,Jeans,Clothing,5,1812.78,0.2,7251.12,2560.98,Cash,Online
+ORD10930,2025-12-16,Vikram Nair,Mumbai,Sana,Headphones,Electronics,6,2402.53,0.05,13694.42,2983.42,Debit Card,Offline
+ORD10931,2025-12-11,Pooja Reddy,Chennai,Sana,Smartphone,Electronics,5,23447.07,0.1,105511.82,30158.95,Debit Card,Online
+ORD10932,2025-12-24,Rohan Rao,Delhi,Sana,Sunglasses,Accessories,6,1184.67,0.0,7108.02,982.76,Cash,Online
+ORD10933,2025-09-22,Ananya Patel,Hyderabad,Diya,Shoes,Clothing,5,2779.68,0.0,13898.4,4612.94,Cash,Offline
+ORD10934,2025-01-26,Ishaan Patel,Kolkata,Diya,Desk,Furniture,6,8407.16,0.1,45398.66,13643.56,UPI,Online
+ORD10935,2025-07-05,Priya Reddy,Bengaluru,Sana,Shoes,Clothing,2,2528.61,0.1,4551.5,1121.7,Net Banking,Online
+ORD10936,2025-11-27,Aarav Sharma,Delhi,Kabir,Smartphone,Electronics,4,22683.27,0.1,81659.77,12203.97,Net Banking,Offline
+ORD10937,2025-04-15,Rohan Patel,Pune,Ananya,Desk,Furniture,2,8288.65,0.2,13261.84,4550.18,Cash,Online
+ORD10938,2025-07-06,Kabir Das,Chennai,Diya,T-Shirt,Clothing,5,641.81,0.0,3209.05,1183.7,Debit Card,Offline
+ORD10939,2025-06-01,Nikhil Kumar,Mumbai,Sana,Laptop,Electronics,6,59394.83,0.15,302913.63,39629.67,Credit Card,Online
+ORD10940,2025-12-22,Rahul Nair,Kolkata,Sana,Sunglasses,Accessories,3,1159.03,0.0,3477.09,467.01,Debit Card,Offline
+ORD10941,2025-02-13,Sana Kumar,Chennai,Meera,Shoes,Clothing,7,2388.85,0.15,14213.66,5196.07,Debit Card,Online
+ORD10942,2025-07-24,Vikram Iyer,Hyderabad,Sana,Backpack,Accessories,7,1511.36,0.05,10050.54,3751.32,Debit Card,Offline
+ORD10943,2025-02-01,Rahul Reddy,Bengaluru,Diya,Jeans,Clothing,6,1831.65,0.2,8791.92,1695.74,UPI,Offline
+ORD10944,2025-09-17,Priya Patel,Bengaluru,Ananya,T-Shirt,Clothing,2,579.72,0.1,1043.5,343.55,UPI,Online
+ORD10945,2025-11-12,Priya Sharma,Delhi,Sana,Monitor,Electronics,4,11728.84,0.1,42223.82,5482.76,Credit Card,Online
+ORD10946,2025-01-01,Pooja Sharma,Chennai,Kabir,Headphones,Electronics,4,2683.05,0.05,10195.59,2569.87,Debit Card,Online
+ORD10947,2025-09-06,Sneha Patel,Jaipur,Ishaan,Bookshelf,Furniture,6,4759.47,0.2,22845.46,7437.99,Debit Card,Online
+ORD10948,2025-10-02,Aarav Singh,Hyderabad,Rohan,Bookshelf,Furniture,3,5192.52,0.1,14019.8,1915.93,Credit Card,Online
+ORD10949,2025-08-18,Vikram Rao,Jaipur,Ishaan,Jacket,Clothing,7,3293.64,0.0,23055.48,5499.46,UPI,Online
+ORD10950,2025-02-15,Pooja Patel,Bengaluru,Meera,Office Chair,Furniture,6,7124.56,0.05,40609.99,9797.62,Cash,Offline
+ORD10951,2025-08-09,Meera Das,Delhi,Ishaan,Table,Furniture,1,6829.24,0.2,5463.39,671.14,UPI,Offline
+ORD10952,2025-10-26,Meera Reddy,Chennai,Ishaan,Headphones,Electronics,4,2719.79,0.0,10879.16,2825.26,Cash,Online
+ORD10953,2025-11-01,Arjun Kumar,Mumbai,Diya,Monitor,Electronics,7,10907.05,0.15,64896.95,23353.97,Net Banking,Offline
+ORD10954,2025-10-01,Vikram Patel,Jaipur,Kabir,Laptop,Electronics,4,57482.91,0.1,206938.48,77230.88,UPI,Offline
+ORD10955,2025-12-06,Ishaan Iyer,Jaipur,Diya,Jacket,Clothing,3,3046.51,0.2,7311.62,1394.94,Debit Card,Offline
+ORD10956,2025-09-22,Nikhil Reddy,Jaipur,Ananya,Desk,Furniture,3,8777.29,0.1,23698.68,4627.64,UPI,Online
+ORD10957,2025-12-04,Nikhil Sharma,Kolkata,Diya,Table,Furniture,5,7356.65,0.05,34944.09,7375.55,Net Banking,Offline
+ORD10958,2025-07-22,Ishaan Patel,Bengaluru,Ishaan,Desk,Furniture,3,8179.54,0.15,20857.83,6171.82,Credit Card,Online
+ORD10959,2025-02-20,Kavya Gupta,Hyderabad,Rohan,Table,Furniture,5,7320.33,0.05,34771.57,11347.0,Debit Card,Online
+ORD10960,2025-11-20,Rahul Patel,Kolkata,Diya,Jacket,Clothing,4,3279.3,0.2,10493.76,1610.25,Credit Card,Online
+ORD10961,2025-05-28,Rahul Iyer,Pune,Rohan,Bookshelf,Furniture,4,4543.21,0.0,18172.84,5103.64,Net Banking,Offline
+ORD10962,2025-12-19,Meera Sharma,Jaipur,Ananya,Office Chair,Furniture,6,6747.01,0.1,36433.85,8732.9,Cash,Offline
+ORD10963,2025-11-21,Arjun Patel,Hyderabad,Rohan,Jacket,Clothing,4,3130.83,0.05,11897.15,2184.51,Credit Card,Online
+ORD10964,2025-05-31,Pooja Gupta,Hyderabad,Aarav,Table,Furniture,5,7378.5,0.15,31358.62,6466.15,Cash,Offline
+ORD10965,2025-12-10,Meera Kumar,Hyderabad,Diya,Backpack,Accessories,4,1434.93,0.0,5739.72,1512.61,Net Banking,Offline
+ORD10966,2025-04-20,Kavya Das,Bengaluru,Ananya,Jeans,Clothing,7,1753.42,0.05,11660.24,3415.14,Cash,Online
+ORD10967,2025-09-23,Kavya Reddy,Delhi,Aarav,Sunglasses,Accessories,5,1123.57,0.0,5617.85,2042.88,Debit Card,Offline
+ORD10968,2025-10-14,Kabir Reddy,Kolkata,Sana,Monitor,Electronics,7,11587.11,0.2,64887.82,20136.55,UPI,Online
+ORD10969,2025-04-22,Priya Nair,Jaipur,Aarav,Watch,Accessories,5,3311.6,0.0,16558.0,2314.68,UPI,Offline
+ORD10970,2025-09-01,Ishaan Nair,Bengaluru,Ishaan,Table,Furniture,5,7016.94,0.0,35084.7,4593.54,UPI,Offline
+ORD10971,2025-07-09,Kabir Reddy,Chennai,Kabir,Smartphone,Electronics,2,20121.69,0.05,38231.21,14007.97,Cash,Offline
+ORD10972,2025-03-15,Aarav Singh,Delhi,Ishaan,Shoes,Clothing,6,2738.76,0.0,16432.56,2999.48,UPI,Online
+ORD10973,2025-12-24,Meera Das,Pune,Kabir,Jeans,Clothing,7,1859.73,0.2,10414.49,1428.15,Credit Card,Offline
+ORD10974,2025-12-22,Kavya Rao,Kolkata,Sana,Smartphone,Electronics,3,22995.0,0.05,65535.75,18573.97,Cash,Offline
+ORD10975,2025-07-31,Diya Das,Chennai,Diya,Bookshelf,Furniture,4,4889.48,0.05,18580.02,4624.81,Debit Card,Online
+ORD10976,2025-04-02,Sneha Sharma,Mumbai,Sana,Table,Furniture,6,7549.72,0.2,36238.66,9444.8,Cash,Online
+ORD10977,2025-02-23,Kabir Nair,Chennai,Rohan,T-Shirt,Clothing,2,540.29,0.05,1026.55,201.98,Debit Card,Offline
+ORD10978,2025-09-10,Kavya Gupta,Bengaluru,Ishaan,Monitor,Electronics,4,12401.63,0.05,47126.19,6018.61,Credit Card,Online
+ORD10979,2025-09-29,Rohan Iyer,Mumbai,Ananya,Monitor,Electronics,2,12113.4,0.2,19381.44,2979.16,UPI,Online
+ORD10980,2025-12-09,Aarav Singh,Pune,Kabir,Headphones,Electronics,6,2683.47,0.0,16100.82,3190.61,Cash,Online
+ORD10981,2025-04-14,Rahul Patel,Kolkata,Ishaan,Laptop,Electronics,5,50383.08,0.1,226723.86,73616.5,UPI,Online
+ORD10982,2025-03-01,Arjun Gupta,Chennai,Rohan,Jeans,Clothing,4,1823.95,0.1,6566.22,1889.45,Credit Card,Offline
+ORD10983,2025-09-24,Vikram Iyer,Chennai,Rohan,Laptop,Electronics,1,50058.23,0.2,40046.58,6027.53,Debit Card,Offline
+ORD10984,2025-02-12,Sneha Nair,Mumbai,Meera,Shoes,Clothing,6,2805.68,0.0,16834.08,5645.02,Debit Card,Online
+ORD10985,2025-04-24,Diya Kumar,Mumbai,Meera,Table,Furniture,7,6652.27,0.15,39581.01,11600.22,Debit Card,Online
+ORD10986,2025-08-21,Kabir Rao,Mumbai,Meera,Office Chair,Furniture,2,6599.38,0.1,11878.88,1930.73,Cash,Online
+ORD10987,2025-02-18,Pooja Kumar,Delhi,Rohan,Jeans,Clothing,1,1732.55,0.0,1732.55,484.56,Debit Card,Offline
+ORD10988,2025-06-08,Aarav Singh,Pune,Rohan,Jacket,Clothing,1,3166.53,0.1,2849.88,1037.86,Cash,Offline
+ORD10989,2025-07-09,Kavya Das,Jaipur,Ananya,Sunglasses,Accessories,6,1100.83,0.0,6604.98,1499.67,Net Banking,Online
+ORD10990,2025-11-18,Sana Das,Pune,Ishaan,T-Shirt,Clothing,7,621.72,0.1,3916.84,979.04,Credit Card,Online
+ORD10991,2025-03-26,Rohan Sharma,Kolkata,Rohan,Jacket,Clothing,7,3428.37,0.05,22798.66,8109.08,Cash,Offline
+ORD10992,2025-07-21,Priya Singh,Chennai,Aarav,Table,Furniture,3,7617.66,0.0,22852.98,2955.73,Credit Card,Online
+ORD10993,2025-05-26,Vikram Rao,Jaipur,Diya,Watch,Accessories,5,3684.15,0.15,15657.64,4238.22,UPI,Offline
+ORD10994,2025-04-28,Ishaan Rao,Delhi,Sana,Monitor,Electronics,1,11790.61,0.15,10022.02,3750.9,Credit Card,Online
+ORD10995,2025-07-03,Meera Singh,Hyderabad,Ishaan,Shoes,Clothing,7,2387.29,0.0,16711.03,2117.87,Net Banking,Online
+ORD10996,2025-07-21,Sana Gupta,Chennai,Sana,Shoes,Clothing,5,2818.0,0.1,12681.0,2648.01,Debit Card,Offline
+ORD10997,2025-03-25,Vikram Gupta,Mumbai,Kabir,Office Chair,Furniture,4,6529.22,0.05,24811.04,6537.44,UPI,Online
+ORD10998,2025-10-17,Diya Sharma,Kolkata,Diya,Smartphone,Electronics,4,21776.89,0.05,82752.18,14003.05,Debit Card,Offline
+ORD10999,2025-04-18,Vikram Reddy,Pune,Ishaan,Desk,Furniture,6,9608.72,0.2,46121.86,16765.74,Credit Card,Offline
+ORD11000,2025-11-20,Ishaan Nair,Hyderabad,Rohan,Table,Furniture,1,7351.36,0.1,6616.22,2239.75,Credit Card,Online
